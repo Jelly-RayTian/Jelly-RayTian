@@ -11,7 +11,7 @@ Verified against GitHub and upstream `main` history. Each pull request is counte
 <!-- BEGIN GENERATED:stats -->
 | External PRs | Officially merged | Squashed onto upstream main | Consolidated, commits in upstream main | Open / draft |
 |--:|--:|--:|--:|--:|
-| **79** | **61** | **3** | **5** | **8 / 1** |
+| **91** | **71** | **3** | **5** | **10 / 1** |
 <!-- END GENERATED:stats -->
 
 - **Officially merged** means GitHub marks the PR merged.
