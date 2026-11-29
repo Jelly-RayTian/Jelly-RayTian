@@ -48,6 +48,10 @@ Team projects from hackathons, kept together in the [CommunihacksSeed](https://g
 
 TypeScript · Rust · C · Swift (small changes) · Python (tests and tooling) · Vulkan/MoltenVK basics · PDF internals (pdf-lib, PDF.js) · Git, GitHub Actions
 
+## Experience
+
+**Software Development Intern — Shinsoft Information Co., Ltd** (Shanghai, China), Jun–Aug 2026, full-time. Software testing and defect investigation: reproduced reported defects in a business application and documented the steps, inputs and conditions needed to trigger them; verified fixes after correction, including a data-saving issue.
+
 ## Education
 
 University of Waterloo, Honours Bachelor of Mathematics (Co-operative Program), started September 2026. During my study term I am looking to join an early-stage team part-time (10–15 hours/week) to build real products; my first official Co-op work term is May–Aug 2027.
