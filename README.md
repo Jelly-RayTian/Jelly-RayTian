@@ -2,6 +2,8 @@
 
 Honours Mathematics (Co-operative Program) student at the **University of Waterloo**, interested in **software engineering, data science and quantitative development**. I build small, careful tools and contribute fixes to open-source projects, with an emphasis on reproducing a bug first and testing the fix.
 
+**Hackathon win:** **Winner, Best Storytelling and Visualizations, [CIVIC Hack 2026](https://civic-hack-2026.devpost.com/)** (Future Cities Institute, University of Waterloo) with [Exodus](https://devpost.com/software/exodus-czjiq5), a four-person team project.
+
 **Portfolio:** [jelly-raytian.github.io](https://jelly-raytian.github.io/) · [中文](https://jelly-raytian.github.io/zh/)
 
 ## Open-source contributions
@@ -32,7 +34,7 @@ Many of these were developed with AI coding assistance, which the PR description
 
 ## Projects
 
-- **[WatDesk](https://github.com/Jelly-RayTian/WatDesk)**: an Edge side-panel extension that gathers Waterloo deadlines, exams and grades from LEARN, Crowdmark and Odyssey into one timeline. Data stays in the browser; passwords are never read. TypeScript, [v1.10.1 released](https://github.com/Jelly-RayTian/WatDesk/releases/latest); live on [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/watdesk/kbfogfkpplnjkcenbpnjilnhhckkdikb). Independent student project, not a University of Waterloo product.
+- **[WatDesk](https://github.com/Jelly-RayTian/WatDesk)**: an Edge side-panel extension that gathers Waterloo deadlines, exams and grades from LEARN, Crowdmark and Odyssey into one timeline. Data stays in the browser; passwords are never read. TypeScript, [v1.11.0 released](https://github.com/Jelly-RayTian/WatDesk/releases/latest) with optional Google Calendar sync; live on [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/watdesk/kbfogfkpplnjkcenbpnjilnhhckkdikb). Independent student project, not a University of Waterloo product.
 - **[WechatSignals](https://github.com/Jelly-RayTian/WechatSignals)**: local-first macOS client for analysing one-to-one WeChat chats (read-only access, anonymisation, SQLite, Keychain). TypeScript.
 - **[CodeCompass](https://github.com/Jelly-RayTian/CodeCompass)** and **[Chronicle](https://github.com/Jelly-RayTian/Chronicle)**: local-first desktop apps in Rust (Tauri for CodeCompass).
 - **[Madeira-Experimental](https://github.com/Jelly-RayTian/Madeira-Experimental)**: an unofficial research fork exploring Windows x64 Vulkan on iPad. Incomplete, and not an official Madeira port.
@@ -41,8 +43,8 @@ Many of these were developed with AI coding assistance, which the PR description
 
 Team projects from hackathons, kept together in the [CommunihacksSeed](https://github.com/CommunihacksSeed) organization. Both were built with teammates and with AI coding assistance.
 
+- **[Exodus](https://github.com/CommunihacksSeed/exodus)** (CIVIC Hack 2026) — **Winner, Best Storytelling and Visualizations** ([Devpost](https://devpost.com/software/exodus-czjiq5)): plain-language explanations of City of Toronto council decisions, each statement linked to the official record. [Live site](https://csclub.uwaterloo.ca/~j49ni/exodus/).
 - **[SeedFlow](https://github.com/CommunihacksSeed/Seedtrack)** (CommuniHacks 2026, Challenge 3): seed request, inventory and order management for Youth in Food Systems. A prototype with fictional demo data, not an official YFS service.
-- **[Exodus](https://github.com/CommunihacksSeed/exodus)** (CIVIC Hack 2026): plain-language explanations of City of Toronto council decisions, each statement linked to the official record. Finalist (one of 6 of 27 teams) and winner of **Best Storytelling and Visualizations**. [Live site](https://csclub.uwaterloo.ca/~j49ni/exodus/).
 
 ## Technologies (from the code above)
 
