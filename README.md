@@ -2,7 +2,9 @@
 
 Honours Mathematics (Co-operative Program) student at the **University of Waterloo**, interested in **software engineering, data science and quantitative development**. I build small, careful tools and contribute fixes to open-source projects, with an emphasis on reproducing a bug first and testing the fix.
 
-**Hackathon win:** **Winner, Best Storytelling and Visualizations, [CIVIC Hack 2026](https://civic-hack-2026.devpost.com/)** (Future Cities Institute, University of Waterloo) with [Exodus](https://devpost.com/software/exodus-czjiq5), a four-person team project.
+**Hackathon wins (November 2026):**
+- **[K-Dub Hacks 2026](https://kdubhacks.com/recap)** (48 hours, Waterloo, 41 projects): **1st** in Track 3 with [Stasis](https://github.com/ItsMyHack/Stasis), **2nd** in Track 2 with [DataNexus](https://github.com/ItsMyHack/DataNexus), **3rd** in Track 4 with [CivicVerse](https://github.com/ItsMyHack/CivicVerse); two-person team with Jun Xi Ni.
+- **[CIVIC Hack 2026](https://civic-hack-2026.devpost.com/)** (Future Cities Institute, University of Waterloo): **Winner, Best Storytelling and Visualizations** with [Exodus](https://devpost.com/software/exodus-czjiq5), a four-person team project.
 
 **Portfolio:** [jelly-raytian.github.io](https://jelly-raytian.github.io/) · [中文](https://jelly-raytian.github.io/zh/)
 
@@ -41,10 +43,13 @@ Many of these were developed with AI coding assistance, which the PR description
 
 ## Hackathons
 
-Team projects from hackathons, kept together in the [CommunihacksSeed](https://github.com/CommunihacksSeed) organization. Both were built with teammates and with AI coding assistance.
+Team projects from hackathons, kept together in the [ItsMyHack](https://github.com/ItsMyHack) organization (formerly CommunihacksSeed). SeedFlow and Exodus were built with teammates and with AI coding assistance.
 
-- **[Exodus](https://github.com/CommunihacksSeed/exodus)** (CIVIC Hack 2026) — **Winner, Best Storytelling and Visualizations** ([Devpost](https://devpost.com/software/exodus-czjiq5)): plain-language explanations of City of Toronto council decisions, each statement linked to the official record. [Live site](https://csclub.uwaterloo.ca/~j49ni/exodus/).
-- **[SeedFlow](https://github.com/CommunihacksSeed/Seedtrack)** (CommuniHacks 2026, Challenge 3): seed request, inventory and order management for Youth in Food Systems. A prototype with fictional demo data, not an official YFS service.
+- **[Stasis](https://github.com/ItsMyHack/Stasis)** (K-Dub Hacks 2026) — **1st place, Track 3 "Audit-Ready, Faster"**: gets a small manufacturer ready for ISO 9001 from the documents it already has; staff dump photos, emails, spreadsheets and voice notes, and Stasis maps them to the standard's clauses and shows the gaps. [Live demo](https://csclub.uwaterloo.ca/~j49ni/stasis/).
+- **[DataNexus](https://github.com/ItsMyHack/DataNexus)** (K-Dub Hacks 2026) — **2nd place, Track 2 "Your Data, Working for You"**: turns a manufacturer's website, PDF spec sheets and spreadsheets into structured product records, each value linked to its source, with reviewer sign-off before export. [Live demo](https://csclub.uwaterloo.ca/~j49ni/datanexus/).
+- **[CivicVerse](https://github.com/ItsMyHack/CivicVerse)** (K-Dub Hacks 2026) — **3rd place, Track 4 "Smalltown Big Portal"**: a demo community portal for St. Jacobs, Ontario, with a map, a grounded assistant and non-emergency reporting that staff handle in a console. [Live demo](https://csclub.uwaterloo.ca/~j49ni/civicverse/).
+- **[Exodus](https://github.com/ItsMyHack/exodus)** (CIVIC Hack 2026) — **Winner, Best Storytelling and Visualizations** ([Devpost](https://devpost.com/software/exodus-czjiq5)): plain-language explanations of City of Toronto council decisions, each statement linked to the official record. [Live site](https://csclub.uwaterloo.ca/~j49ni/exodus/).
+- **[SeedFlow](https://github.com/ItsMyHack/Seedtrack)** (CommuniHacks 2026, Challenge 3): seed request, inventory and order management for Youth in Food Systems. A prototype with fictional demo data, not an official YFS service.
 
 ## Technologies (from the code above)
 
