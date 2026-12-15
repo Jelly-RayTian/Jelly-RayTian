@@ -1,6 +1,6 @@
 # Open-source contributions
 
-Complete record of pull requests authored by [`Jelly-RayTian`](https://github.com/Jelly-RayTian), checked against GitHub and upstream repositories. Live status last refreshed: <!-- GEN_DATE -->2026-12-07<!-- /GEN_DATE -->. Curated notes last verified: 2026-11-02.
+Complete record of pull requests authored by [`Jelly-RayTian`](https://github.com/Jelly-RayTian), checked against GitHub and upstream repositories. Live status last refreshed: <!-- GEN_DATE -->2026-12-15<!-- /GEN_DATE -->. Curated notes last verified: 2026-11-02.
 
 Contents: [Statistics](#statistics) · [Status definitions](#status-definitions) · [Key acknowledgments](#key-acknowledgments) · [External contributions by repository](#external-contributions-by-repository) · [PRs in my own repositories](#pull-requests-in-my-own-repositories) · [How this was verified](#how-this-was-verified) · [Case studies](CASE_STUDIES.md)
 
@@ -11,6 +11,8 @@ Contents: [Statistics](#statistics) · [Status definitions](#status-definitions)
 <!-- BEGIN GENERATED:summary -->
 | Repository | PRs | Merged | Squashed onto main | Consolidated | Open | Draft | Closed, unverified |
 |---|--:|--:|--:|--:|--:|--:|--:|
+| [adaltas/node-csv](https://github.com/adaltas/node-csv) | 1 | 1 | 0 | 0 | 0 | 0 | 0 |
+| [BerriAI/litellm](https://github.com/BerriAI/litellm) | 1 | 1 | 0 | 0 | 0 | 0 | 0 |
 | [DaKheera47/job-ops](https://github.com/DaKheera47/job-ops) | 9 | 4 | 0 | 0 | 5 | 0 | 0 |
 | [dongdongbh/Mindwtr](https://github.com/dongdongbh/Mindwtr) | 1 | 1 | 0 | 0 | 0 | 0 | 0 |
 | [estellathy06/coursepack-ai](https://github.com/estellathy06/coursepack-ai) | 1 | 1 | 0 | 0 | 0 | 0 | 0 |
@@ -25,11 +27,13 @@ Contents: [Statistics](#statistics) · [Status definitions](#status-definitions)
 | [Math-Eray/mathlab-studio](https://github.com/Math-Eray/mathlab-studio) | 7 | 7 | 0 | 0 | 0 | 0 | 0 |
 | [Memoryport/ctxport](https://github.com/Memoryport/ctxport) | 1 | 1 | 0 | 0 | 0 | 0 | 0 |
 | [PDFCraftTool/pdfcraft](https://github.com/PDFCraftTool/pdfcraft) | 70 | 70 | 0 | 0 | 0 | 0 | 0 |
+| [PrefectHQ/prefect](https://github.com/PrefectHQ/prefect) | 2 | 0 | 0 | 0 | 2 | 0 | 0 |
 | [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
+| [Taku-OS/taku-os](https://github.com/Taku-OS/taku-os) | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
 | [willfaust/Madeira](https://github.com/willfaust/Madeira) | 15 | 5 | 3 | 5 | 1 | 1 | 0 |
-| **External total** | **133** | **112** | **3** | **5** | **11** | **1** | **1** |
+| **External total** | **138** | **114** | **3** | **5** | **13** | **1** | **2** |
 
-Pull requests in my own repositories (not counted above): **13** (12 merged, 1 closed unmerged, 0 open). All PRs authored by `Jelly-RayTian`: **146**.
+Pull requests in my own repositories (not counted above): **13** (12 merged, 1 closed unmerged, 0 open). All PRs authored by `Jelly-RayTian`: **151**.
 <!-- END GENERATED:summary -->
 
 "Squashed" and "consolidated" PRs are **not** counted as merged. Each is counted exactly once, under its own status; replacement PRs written by maintainers are not counted at all.
@@ -59,6 +63,34 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 ## External contributions by repository
 
 <!-- BEGIN GENERATED:external -->
+### [adaltas/node-csv](https://github.com/adaltas/node-csv)
+
+| PR | Title | Status | In upstream main |
+|--:|---|---|---|
+| [#584](https://github.com/adaltas/node-csv/pull/584) | fix(csv-parse): avoid quadratic copy when grouping duplicate columns | Merged | Yes |
+
+#### [adaltas/node-csv#584](https://github.com/adaltas/node-csv/pull/584): fix(csv-parse): avoid quadratic copy when grouping duplicate columns
+
+- **Description:** _Not yet curated._
+- **GitHub status:** Merged on 2026-12-14; opened 2026-12-14; +32 / −1 in 2 files.
+- **In upstream `master`:** Yes, the merge commit is reachable from `master` (checked via the compare API).
+- **Maintainer / reviewer:** No comment or review on the PR.
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
+
+### [BerriAI/litellm](https://github.com/BerriAI/litellm)
+
+| PR | Title | Status | In upstream main |
+|--:|---|---|---|
+| [#58248](https://github.com/BerriAI/litellm/pull/58248) | fix(router): import redis lazily so Router() works without the proxy extras | Merged | Yes |
+
+#### [BerriAI/litellm#58248](https://github.com/BerriAI/litellm/pull/58248): fix(router): import redis lazily so Router() works without the proxy extras
+
+- **Description:** _Not yet curated._
+- **GitHub status:** Merged on 2026-12-12; opened 2026-12-12; +13 / −3 in 2 files.
+- **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
+- **Maintainer / reviewer:** No comment or review on the PR.
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
+
 ### [DaKheera47/job-ops](https://github.com/DaKheera47/job-ops)
 
 | PR | Title | Status | In upstream main |
@@ -79,7 +111,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-10-27; opened 2026-10-25; +208 / −1 in 6 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** [Maintainer: "thanks for the contribution!"](https://github.com/DaKheera47/job-ops/pull/787#issuecomment-6445299749)
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [DaKheera47/job-ops#788](https://github.com/DaKheera47/job-ops/pull/788): fix(jobs): preserve local posting dates across timezones and DST
 
@@ -87,7 +119,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-10-27; opened 2026-10-27; +49 / −8 in 3 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** [Maintainer: "nice! thanks for the contribution!"](https://github.com/DaKheera47/job-ops/pull/788#issuecomment-6445283059)
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [DaKheera47/job-ops#789](https://github.com/DaKheera47/job-ops/pull/789): feat(manual-import): read job descriptions from text PDFs
 
@@ -95,7 +127,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-10-27; opened 2026-10-27; +388 / −4 in 7 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** [Maintainer: "good fix! thanks for the contribution!"](https://github.com/DaKheera47/job-ops/pull/789#issuecomment-6445274915)
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [DaKheera47/job-ops#791](https://github.com/DaKheera47/job-ops/pull/791): feat: optional lean scoring and Claude CLI modes to reduce AI usage
 
@@ -103,7 +135,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Open; opened 2026-10-27; +288 / −4 in 13 files.
 - **In upstream main:** Not applicable (not merged or integrated).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [DaKheera47/job-ops#792](https://github.com/DaKheera47/job-ops/pull/792): feat: add Simplified Chinese (zh-CN) interface language
 
@@ -111,7 +143,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Open; opened 2026-10-27; +3282 / −2183 in 84 files.
 - **In upstream main:** Not applicable (not merged or integrated).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [DaKheera47/job-ops#793](https://github.com/DaKheera47/job-ops/pull/793): feat: add include/exclude keyword filters to the jobs list
 
@@ -119,7 +151,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Open; opened 2026-10-27; +316 / −5 in 16 files.
 - **In upstream main:** Not applicable (not merged or integrated).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [DaKheera47/job-ops#794](https://github.com/DaKheera47/job-ops/pull/794): fix(llm): preserve fenced text and complete JSON response values
 
@@ -127,7 +159,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Open; opened 2026-10-27; +116 / −2 in 4 files.
 - **In upstream main:** Not applicable (not merged or integrated).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [DaKheera47/job-ops#795](https://github.com/DaKheera47/job-ops/pull/795): feat(jobs): export filtered and selected jobs to CSV
 
@@ -135,7 +167,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Open; opened 2026-10-28; +400 / −4 in 7 files.
 - **In upstream main:** Not applicable (not merged or integrated).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [DaKheera47/job-ops#801](https://github.com/DaKheera47/job-ops/pull/801): feat(settings): refresh model suggestions without changing selection
 
@@ -143,7 +175,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-25; opened 2026-11-02; +187 / −2 in 3 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 ### [dongdongbh/Mindwtr](https://github.com/dongdongbh/Mindwtr)
 
@@ -157,7 +189,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-27; opened 2026-11-24; +67 / −2 in 4 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 ### [estellathy06/coursepack-ai](https://github.com/estellathy06/coursepack-ai)
 
@@ -171,7 +203,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-16; opened 2026-11-16; +613 / −537 in 15 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 ### [ItsMyHack/CivicVerse](https://github.com/ItsMyHack/CivicVerse)
 
@@ -186,7 +218,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-29; opened 2026-11-29; +724 / −313 in 21 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [ItsMyHack/CivicVerse#2](https://github.com/ItsMyHack/CivicVerse/pull/2): Live demo: less chrome, more room for the two panes
 
@@ -194,7 +226,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-29; opened 2026-11-29; +144 / −103 in 3 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 ### [ItsMyHack/DataNexus](https://github.com/ItsMyHack/DataNexus)
 
@@ -211,7 +243,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-29; opened 2026-11-29; +1053 / −257 in 19 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [ItsMyHack/DataNexus#2](https://github.com/ItsMyHack/DataNexus/pull/2): Fix blank page after redeploy (stale route chunks)
 
@@ -219,7 +251,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-29; opened 2026-11-29; +172 / −8 in 5 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [ItsMyHack/DataNexus#3](https://github.com/ItsMyHack/DataNexus/pull/3): Guided demo: say where to click at every step
 
@@ -227,7 +259,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-29; opened 2026-11-29; +295 / −59 in 4 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [ItsMyHack/DataNexus#4](https://github.com/ItsMyHack/DataNexus/pull/4): Guided demo: last step reacts to Download
 
@@ -235,7 +267,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-29; opened 2026-11-29; +25 / −7 in 2 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 ### [ItsMyHack/exodus](https://github.com/ItsMyHack/exodus)
 
@@ -259,7 +291,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-14; opened 2026-11-14; +299 / −30 in 15 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [ItsMyHack/exodus#2](https://github.com/ItsMyHack/exodus/pull/2): Resident tools: listen to the page, add the meeting to a calendar, share
 
@@ -267,7 +299,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-14; opened 2026-11-14; +555 / −8 in 8 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [ItsMyHack/exodus#3](https://github.com/ItsMyHack/exodus/pull/3): Game-style 3D map: time of day, storey-by-storey holograms, flight controls, guided tour
 
@@ -275,7 +307,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-14; opened 2026-11-14; +628 / −37 in 6 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [ItsMyHack/exodus#4](https://github.com/ItsMyHack/exodus/pull/4): New pages: How decisions are made, Words (glossary + tooltips), How we check, My ward
 
@@ -283,7 +315,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-14; opened 2026-11-14; +1146 / −6 in 20 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [ItsMyHack/exodus#5](https://github.com/ItsMyHack/exodus/pull/5): French and Chinese interface, offline support, lazy-loaded maps, real app icon
 
@@ -291,7 +323,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-14; opened 2026-11-14; +1214 / −252 in 29 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [ItsMyHack/exodus#6](https://github.com/ItsMyHack/exodus/pull/6): Docs: design document, README, submission pack and video script for PRs #1–#5
 
@@ -299,7 +331,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-14; opened 2026-11-14; +117 / −12 in 4 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [ItsMyHack/exodus#11](https://github.com/ItsMyHack/exodus/pull/11): Opaque map controls, EN | FR | 中文 language switch, remove English-content banner
 
@@ -307,7 +339,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-14; opened 2026-11-14; +52 / −45 in 5 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [ItsMyHack/exodus#13](https://github.com/ItsMyHack/exodus/pull/13): Fix: odd building shapes in map tiles could blank the whole page
 
@@ -315,7 +347,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-14; opened 2026-11-14; +69 / −7 in 6 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [ItsMyHack/exodus#14](https://github.com/ItsMyHack/exodus/pull/14): Drive mode: a toy car on the 3D map, visit every decision
 
@@ -323,7 +355,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-14; opened 2026-11-14; +447 / −2 in 7 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [ItsMyHack/exodus#15](https://github.com/ItsMyHack/exodus/pull/15): Docs: drive mode and the map crash fix
 
@@ -331,7 +363,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-14; opened 2026-11-14; +24 / −6 in 3 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [ItsMyHack/exodus#17](https://github.com/ItsMyHack/exodus/pull/17): Human sign-off: all 15 explanations reviewed by Ray Tian
 
@@ -339,7 +371,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-14; opened 2026-11-14; +75 / −75 in 17 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 ### [ItsMyHack/HydroSpectre](https://github.com/ItsMyHack/HydroSpectre)
 
@@ -354,7 +386,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-29; opened 2026-11-29; +1053 / −216 in 27 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [ItsMyHack/HydroSpectre#2](https://github.com/ItsMyHack/HydroSpectre/pull/2): Commander: fall back to the baseline run when no run is selected
 
@@ -362,7 +394,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-29; opened 2026-11-29; +9 / −2 in 1 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 ### [ItsMyHack/Seedtrack](https://github.com/ItsMyHack/Seedtrack)
 
@@ -377,7 +409,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **In upstream main:** ⚠ check failed; see warning below.
 - **Maintainer / reviewer:** No comment or review on the PR.
 - **⚠ Warning:** merge commit not reachable from default branch
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 ### [ItsMyHack/Stasis](https://github.com/ItsMyHack/Stasis)
 
@@ -391,7 +423,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-28; opened 2026-11-28; +1023 / −2 in 10 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 ### [Leviidev/Henge](https://github.com/Leviidev/Henge)
 
@@ -407,7 +439,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Closed, no verified integration (closed 2026-11-09, GitHub does not mark it merged); opened 2026-11-08; +30 / −15 in 1 files.
 - **In upstream main:** Not applicable (not merged or integrated).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [Leviidev/Henge#60](https://github.com/Leviidev/Henge/pull/60): Prevent hvsparse from overwriting its input
 
@@ -415,7 +447,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-10; opened 2026-11-09; +23 / −4 in 1 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [Leviidev/Henge#61](https://github.com/Leviidev/Henge/pull/61): Block duplicate macOS installs during preflight
 
@@ -423,7 +455,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-10; opened 2026-11-09; +6 / −1 in 2 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 ### [Math-Eray/001](https://github.com/Math-Eray/001)
 
@@ -437,10 +469,10 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 #### [Math-Eray/001#96](https://github.com/Math-Eray/001/pull/96): MathLab research updates (mathlab/research)
 
 - **Description:** _Not yet curated._
-- **GitHub status:** Open; opened 2026-12-04; +3294 / −0 in 69 files.
+- **GitHub status:** Open; opened 2026-12-04; +6950 / −0 in 122 files.
 - **In upstream main:** Not applicable (not merged or integrated).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [Math-Eray/001#97](https://github.com/Math-Eray/001/pull/97): MathLab: Erdos-Szekeres monotone subsequence theorem for 5 terms
 
@@ -448,7 +480,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Open; opened 2026-12-07; +1776 / −0 in 21 files.
 - **In upstream main:** Not applicable (not merged or integrated).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [Math-Eray/001#98](https://github.com/Math-Eray/001/pull/98): MathLab: An explicit Erdős-Straus family inside the uncovered class 121 mod 840
 
@@ -456,7 +488,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Open; opened 2026-12-07; +2059 / −0 in 22 files.
 - **In upstream main:** Not applicable (not merged or integrated).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [Math-Eray/001#99](https://github.com/Math-Eray/001/pull/99): MathLab: An explicit Erdős-Straus family inside the uncovered class 121 mod 840
 
@@ -464,7 +496,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Open; opened 2026-12-07; +2059 / −0 in 22 files.
 - **In upstream main:** Not applicable (not merged or integrated).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 ### [Math-Eray/mathlab-studio](https://github.com/Math-Eray/mathlab-studio)
 
@@ -484,7 +516,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-12-02; opened 2026-12-02; +2134 / −6 in 23 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [Math-Eray/mathlab-studio#12](https://github.com/Math-Eray/mathlab-studio/pull/12): Render math in project titles; keep readiness badge on one line
 
@@ -492,7 +524,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-12-02; opened 2026-12-02; +7 / −7 in 4 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [Math-Eray/mathlab-studio#13](https://github.com/Math-Eray/mathlab-studio/pull/13): Research recovery from GitHub, Muse discovery, seed research memory, portfolio-style UI
 
@@ -500,7 +532,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-12-02; opened 2026-12-02; +3261 / −267 in 44 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [Math-Eray/mathlab-studio#14](https://github.com/Math-Eray/mathlab-studio/pull/14): Talk to a study, choose models per step, see exactly where it is
 
@@ -508,7 +540,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-12-02; opened 2026-12-02; +521 / −28 in 15 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [Math-Eray/mathlab-studio#17](https://github.com/Math-Eray/mathlab-studio/pull/17): Restore the bilingual interface and fix the GitHub sync layout
 
@@ -516,7 +548,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-12-04; opened 2026-12-03; +769 / −658 in 24 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [Math-Eray/mathlab-studio#18](https://github.com/Math-Eray/mathlab-studio/pull/18): Switch subscription from a paused study and fix the route marks
 
@@ -524,7 +556,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-12-04; opened 2026-12-04; +107 / −12 in 6 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [Math-Eray/mathlab-studio#19](https://github.com/Math-Eray/mathlab-studio/pull/19): Use a single prover
 
@@ -532,7 +564,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-12-04; opened 2026-12-04; +27 / −37 in 13 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 ### [Memoryport/ctxport](https://github.com/Memoryport/ctxport)
 
@@ -547,7 +579,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **In upstream main:** ⚠ check failed; see warning below.
 - **Maintainer / reviewer:** No comment or review on the PR.
 - **⚠ Warning:** merge commit not reachable from default branch
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 ### [PDFCraftTool/pdfcraft](https://github.com/PDFCraftTool/pdfcraft)
 
@@ -630,7 +662,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-10-27; opened 2026-10-25; +160 / −1 in 2 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#253](https://github.com/PDFCraftTool/pdfcraft/pull/253): fix(editor): select previous query when reopening find
 
@@ -638,7 +670,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-10-27; opened 2026-10-25; +79 / −1 in 2 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#254](https://github.com/PDFCraftTool/pdfcraft/pull/254): fix(workflow): preserve literal values during token interpolation
 
@@ -646,7 +678,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-10-27; opened 2026-10-25; +53 / −10 in 3 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#255](https://github.com/PDFCraftTool/pdfcraft/pull/255): fix(bookmarks): preserve subtree on descendant drop
 
@@ -654,7 +686,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-10-27; opened 2026-10-25; +104 / −8 in 2 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#257](https://github.com/PDFCraftTool/pdfcraft/pull/257): fix(page-labels): preserve Unicode prefixes in saved PDFs
 
@@ -662,7 +694,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-10-27; opened 2026-10-26; +28 / −1 in 2 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#264](https://github.com/PDFCraftTool/pdfcraft/pull/264): fix(page-labels): prevent oversized ranges from freezing preview and export
 
@@ -670,7 +702,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-10-29; opened 2026-10-27; +110 / −113 in 5 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#265](https://github.com/PDFCraftTool/pdfcraft/pull/265): fix(pdf-to-zip): preserve documents with duplicate filenames
 
@@ -678,7 +710,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-10-29; opened 2026-10-27; +84 / −3 in 3 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#266](https://github.com/PDFCraftTool/pdfcraft/pull/266): fix(rotate): retain editable forms, bookmarks and internal links
 
@@ -686,7 +718,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-10-30; opened 2026-10-28; +127 / −9 in 3 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#267](https://github.com/PDFCraftTool/pdfcraft/pull/267): fix(bookmarks): retain destination position, zoom and fit mode
 
@@ -694,7 +726,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-10-29; opened 2026-10-28; +137 / −18 in 5 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#268](https://github.com/PDFCraftTool/pdfcraft/pull/268): fix(metadata): preserve unedited fields and honor date opt-out
 
@@ -702,7 +734,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-10-29; opened 2026-10-28; +67 / −1 in 3 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#273](https://github.com/PDFCraftTool/pdfcraft/pull/273): feat(reader): add remembered right-to-left spread order
 
@@ -710,7 +742,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-04; opened 2026-10-29; +183 / −1 in 7 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#274](https://github.com/PDFCraftTool/pdfcraft/pull/274): fix(editor): preserve object aspect ratio while Shift-resizing
 
@@ -718,7 +750,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-04; opened 2026-10-29; +52 / −3 in 3 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#277](https://github.com/PDFCraftTool/pdfcraft/pull/277): feat(bookmarks): move multi-selections across the outline tree
 
@@ -726,7 +758,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-04; opened 2026-11-02; +232 / −86 in 4 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#278](https://github.com/PDFCraftTool/pdfcraft/pull/278): test(editor): cover editing PDFs containing zero-width spaces
 
@@ -734,7 +766,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-04; opened 2026-11-02; +164 / −0 in 4 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#280](https://github.com/PDFCraftTool/pdfcraft/pull/280): fix(reverse): retain forms, bookmarks, links and metadata when reversing pages
 
@@ -742,7 +774,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-04; opened 2026-11-02; +148 / −13 in 4 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#281](https://github.com/PDFCraftTool/pdfcraft/pull/281): fix(add-blank-page): retain forms, bookmarks, links and metadata
 
@@ -750,7 +782,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-04; opened 2026-11-02; +142 / −26 in 4 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#282](https://github.com/PDFCraftTool/pdfcraft/pull/282): fix(remove-blank-pages): retain forms, bookmarks, links and metadata
 
@@ -758,7 +790,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-04; opened 2026-11-02; +149 / −5 in 4 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#283](https://github.com/PDFCraftTool/pdfcraft/pull/283): fix(background-color): retain forms, bookmarks, links and metadata
 
@@ -766,7 +798,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-04; opened 2026-11-02; +179 / −26 in 4 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#284](https://github.com/PDFCraftTool/pdfcraft/pull/284): fix(rotate-custom): retain forms, bookmarks, links and metadata for right-angle rotations
 
@@ -774,7 +806,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-05; opened 2026-11-02; +151 / −4 in 4 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#285](https://github.com/PDFCraftTool/pdfcraft/pull/285): fix: let page-embedding tools handle blank pages that have no content stream
 
@@ -782,7 +814,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-05; opened 2026-11-02; +165 / −9 in 14 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#286](https://github.com/PDFCraftTool/pdfcraft/pull/286): fix(organize): retain forms, bookmarks, links and metadata in the pdf-lib path
 
@@ -790,7 +822,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-05; opened 2026-11-02; +164 / −11 in 4 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#287](https://github.com/PDFCraftTool/pdfcraft/pull/287): fix(fix-page-size): honour the /Rotate of source pages
 
@@ -798,7 +830,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-05; opened 2026-11-02; +56 / −8 in 2 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#288](https://github.com/PDFCraftTool/pdfcraft/pull/288): fix(n-up): honour the /Rotate of source pages
 
@@ -806,7 +838,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-07; opened 2026-11-02; +124 / −8 in 4 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#292](https://github.com/PDFCraftTool/pdfcraft/pull/292): fix(uniform-resize): honour the /Rotate of source pages
 
@@ -814,7 +846,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-07; opened 2026-11-02; +140 / −5 in 4 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#293](https://github.com/PDFCraftTool/pdfcraft/pull/293): fix(ci): normalize extracted AppDir permissions before repacking the Linux AppImage
 
@@ -822,7 +854,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-07; opened 2026-11-02; +57 / −0 in 2 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#307](https://github.com/PDFCraftTool/pdfcraft/pull/307): fix(fix-page-size): restore blank-page guard dropped when #287 merged
 
@@ -830,7 +862,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-16; opened 2026-11-10; +1 / −1 in 1 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#308](https://github.com/PDFCraftTool/pdfcraft/pull/308): fix(overlay): apply layers in place so documents keep their data and rotated pages stay upright
 
@@ -838,7 +870,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-16; opened 2026-11-10; +145 / −52 in 2 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#312](https://github.com/PDFCraftTool/pdfcraft/pull/312): fix(page-numbers): place numbers on the displayed page when it has /Rotate
 
@@ -846,7 +878,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-16; opened 2026-11-10; +117 / −2 in 3 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#313](https://github.com/PDFCraftTool/pdfcraft/pull/313): fix(header-footer): place headers and footers on the displayed page when it has /Rotate
 
@@ -854,7 +886,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-16; opened 2026-11-10; +129 / −7 in 3 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#314](https://github.com/PDFCraftTool/pdfcraft/pull/314): fix(watermark): lay the watermark out on the displayed page when it has /Rotate
 
@@ -862,7 +894,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-16; opened 2026-11-10; +132 / −1 in 3 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#315](https://github.com/PDFCraftTool/pdfcraft/pull/315): fix(crop): map the displayed crop rectangle onto pages that have /Rotate
 
@@ -870,7 +902,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-16; opened 2026-11-10; +101 / −2 in 3 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#316](https://github.com/PDFCraftTool/pdfcraft/pull/316): fix(extract): retain forms, bookmarks, links and metadata in the pdf-lib path
 
@@ -878,7 +910,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-16; opened 2026-11-10; +97 / −15 in 2 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#317](https://github.com/PDFCraftTool/pdfcraft/pull/317): fix(rotate-custom): handle blank pages when rotating by an arbitrary angle
 
@@ -886,7 +918,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-16; opened 2026-11-10; +20 / −1 in 2 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#318](https://github.com/PDFCraftTool/pdfcraft/pull/318): fix(posterize): cut tiles from the displayed page when it has /Rotate
 
@@ -894,7 +926,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-16; opened 2026-11-10; +145 / −25 in 3 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#319](https://github.com/PDFCraftTool/pdfcraft/pull/319): fix(combine-single-page): size and draw pages as displayed when they have /Rotate
 
@@ -902,7 +934,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-16; opened 2026-11-10; +125 / −14 in 3 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#320](https://github.com/PDFCraftTool/pdfcraft/pull/320): fix(processors): add the output suffix for upper-case .PDF file names
 
@@ -910,7 +942,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-16; opened 2026-11-10; +54 / −20 in 19 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#321](https://github.com/PDFCraftTool/pdfcraft/pull/321): fix(tools): add the download suffix for upper-case .PDF file names
 
@@ -918,7 +950,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-16; opened 2026-11-10; +71 / −49 in 49 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#322](https://github.com/PDFCraftTool/pdfcraft/pull/322): fix(i18n): add the Edit Metadata date strings to the Polish, Czech and Hindi catalogs
 
@@ -926,7 +958,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-16; opened 2026-11-10; +15 / −0 in 3 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#323](https://github.com/PDFCraftTool/pdfcraft/pull/323): fix(i18n): translate the 35 missing Digital Sign, Edit Metadata and Edit PDF strings in Chinese
 
@@ -934,7 +966,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-16; opened 2026-11-10; +38 / −3 in 1 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#337](https://github.com/PDFCraftTool/pdfcraft/pull/337): fix(pdf-to-cbz): preserve filename sort order beyond 999 pages
 
@@ -942,7 +974,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-23; opened 2026-11-23; +63 / −1 in 2 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#338](https://github.com/PDFCraftTool/pdfcraft/pull/338): fix(remove-annotations): preserve unselected annotation types
 
@@ -950,7 +982,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-23; opened 2026-11-23; +59 / −6 in 2 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#339](https://github.com/PDFCraftTool/pdfcraft/pull/339): fix(add-blank-page): match the displayed source page dimensions
 
@@ -958,7 +990,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-23; opened 2026-11-23; +39 / −1 in 2 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#340](https://github.com/PDFCraftTool/pdfcraft/pull/340): fix(bookmarks-auto): detect headings drawn with rotated text matrices
 
@@ -966,7 +998,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-23; opened 2026-11-23; +51 / −1 in 2 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#341](https://github.com/PDFCraftTool/pdfcraft/pull/341): fix(cbz-to-pdf): composite transparent images on white before JPEG conversion
 
@@ -974,7 +1006,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-23; opened 2026-11-23; +47 / −0 in 2 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#342](https://github.com/PDFCraftTool/pdfcraft/pull/342): fix(json-to-pdf): stop wrapping when the margins leave no room for text
 
@@ -982,7 +1014,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-23; opened 2026-11-23; +34 / −2 in 2 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#343](https://github.com/PDFCraftTool/pdfcraft/pull/343): fix(page-dimensions): report displayed orientation for rotated pages
 
@@ -990,7 +1022,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-23; opened 2026-11-23; +34 / −1 in 2 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#344](https://github.com/PDFCraftTool/pdfcraft/pull/344): fix(page-numbers): include the start offset in total placeholders
 
@@ -998,7 +1030,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-23; opened 2026-11-23; +49 / −4 in 3 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#345](https://github.com/PDFCraftTool/pdfcraft/pull/345): fix(sign): report failed signature images instead of exporting unsigned output
 
@@ -1006,7 +1038,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-23; opened 2026-11-23; +42 / −1 in 2 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#346](https://github.com/PDFCraftTool/pdfcraft/pull/346): fix(pdf-to-slide): retain pipe characters and ignore marked-content records
 
@@ -1014,7 +1046,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-25; opened 2026-11-23; +44 / −9 in 2 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#347](https://github.com/PDFCraftTool/pdfcraft/pull/347): fix(pdf-to-zip): reset cancellation when starting a new archive
 
@@ -1022,7 +1054,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-25; opened 2026-11-23; +24 / −0 in 2 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#348](https://github.com/PDFCraftTool/pdfcraft/pull/348): fix(overlay): honor the layer document page rotation
 
@@ -1030,7 +1062,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-25; opened 2026-11-23; +79 / −13 in 2 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#349](https://github.com/PDFCraftTool/pdfcraft/pull/349): fix(split): reject noninteger page range endpoints
 
@@ -1038,7 +1070,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-25; opened 2026-11-23; +54 / −0 in 2 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#350](https://github.com/PDFCraftTool/pdfcraft/pull/350): fix(text-to-pdf): preserve words before Windows and legacy Mac line endings
 
@@ -1046,7 +1078,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-25; opened 2026-11-23; +34 / −1 in 2 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#351](https://github.com/PDFCraftTool/pdfcraft/pull/351): fix(dead-link-debugger): resolve indirect link objects and decode PDF strings
 
@@ -1054,7 +1086,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-25; opened 2026-11-23; +45 / −5 in 3 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#352](https://github.com/PDFCraftTool/pdfcraft/pull/352): fix(interactive-toc): use an encodable return-link label
 
@@ -1062,7 +1094,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-25; opened 2026-11-23; +47 / −1 in 2 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#353](https://github.com/PDFCraftTool/pdfcraft/pull/353): fix(signature-anchor): embed the bundled font for non-WinAnsi labels
 
@@ -1070,7 +1102,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-25; opened 2026-11-23; +59 / −1 in 2 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#354](https://github.com/PDFCraftTool/pdfcraft/pull/354): fix(lossless-slicer): map the visual slice into rotated page coordinates
 
@@ -1078,7 +1110,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-25; opened 2026-11-23; +49 / −8 in 2 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#355](https://github.com/PDFCraftTool/pdfcraft/pull/355): fix(two-column-reflow): crop columns in displayed page coordinates
 
@@ -1086,7 +1118,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-25; opened 2026-11-23; +56 / −10 in 2 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#356](https://github.com/PDFCraftTool/pdfcraft/pull/356): fix(annotation-exporter): read PDF.js text objects for notes and authors
 
@@ -1094,7 +1126,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-25; opened 2026-11-24; +30 / −2 in 2 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#357](https://github.com/PDFCraftTool/pdfcraft/pull/357): fix(citation-linker): write URI strings and preserve indirect annotations
 
@@ -1102,7 +1134,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-25; opened 2026-11-24; +41 / −2 in 3 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#358](https://github.com/PDFCraftTool/pdfcraft/pull/358): fix(email-to-pdf): decode RFC 2047 header bytes using their charset
 
@@ -1110,7 +1142,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-25; opened 2026-11-24; +33 / −14 in 2 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#359](https://github.com/PDFCraftTool/pdfcraft/pull/359): fix(form-filler): generate appearances for Chinese text values
 
@@ -1118,7 +1150,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-25; opened 2026-11-24; +54 / −2 in 2 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#360](https://github.com/PDFCraftTool/pdfcraft/pull/360): fix(form-filler): remove stale widget references after flattening
 
@@ -1126,7 +1158,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-25; opened 2026-11-24; +44 / −0 in 2 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#361](https://github.com/PDFCraftTool/pdfcraft/pull/361): fix(form-logic): preserve Unicode and control characters in rule scripts
 
@@ -1134,7 +1166,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-25; opened 2026-11-24; +43 / −2 in 3 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#362](https://github.com/PDFCraftTool/pdfcraft/pull/362): fix(pdf-to-markdown): reject invalid ranges instead of exporting every page
 
@@ -1142,7 +1174,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-25; opened 2026-11-24; +31 / −1 in 2 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#363](https://github.com/PDFCraftTool/pdfcraft/pull/363): fix(deep-sanitize): honor the layer stripping option for page resources
 
@@ -1150,7 +1182,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-25; opened 2026-11-24; +36 / −3 in 3 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#364](https://github.com/PDFCraftTool/pdfcraft/pull/364): fix(scratchpad): add bottom notes below the original page content
 
@@ -1158,7 +1190,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-25; opened 2026-11-24; +46 / −8 in 2 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#365](https://github.com/PDFCraftTool/pdfcraft/pull/365): fix(uniform-resizer): fit and embed the visible CropBox region
 
@@ -1166,7 +1198,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-25; opened 2026-11-24; +45 / −2 in 2 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#366](https://github.com/PDFCraftTool/pdfcraft/pull/366): fix(spine-bookbinder): center the downward rotated title on the cover
 
@@ -1174,7 +1206,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-25; opened 2026-11-24; +16 / −1 in 2 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [PDFCraftTool/pdfcraft#367](https://github.com/PDFCraftTool/pdfcraft/pull/367): fix(stamps): keep preset labels inside the rotated border
 
@@ -1182,7 +1214,30 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-25; opened 2026-11-25; +52 / −4 in 2 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
+
+### [PrefectHQ/prefect](https://github.com/PrefectHQ/prefect)
+
+| PR | Title | Status | In upstream main |
+|--:|---|---|---|
+| [#24384](https://github.com/PrefectHQ/prefect/pull/24384) | End the OpenTelemetry span of a sync task run that times out | Open | n/a |
+| [#24385](https://github.com/PrefectHQ/prefect/pull/24385) | Retry the hosted API server health check after a request timeout | Open | n/a |
+
+#### [PrefectHQ/prefect#24384](https://github.com/PrefectHQ/prefect/pull/24384): End the OpenTelemetry span of a sync task run that times out
+
+- **Description:** _Not yet curated._
+- **GitHub status:** Open; opened 2026-12-12; +38 / −0 in 2 files.
+- **In upstream main:** Not applicable (not merged or integrated).
+- **Maintainer / reviewer:** No comment or review on the PR.
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
+
+#### [PrefectHQ/prefect#24385](https://github.com/PrefectHQ/prefect/pull/24385): Retry the hosted API server health check after a request timeout
+
+- **Description:** _Not yet curated._
+- **GitHub status:** Open; opened 2026-12-12; +4 / −1 in 1 files.
+- **In upstream main:** Not applicable (not merged or integrated).
+- **Maintainer / reviewer:** No comment or review on the PR.
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 ### [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock)
 
@@ -1196,7 +1251,21 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Open; opened 2026-11-09; +2 / −3 in 1 files.
 - **In upstream main:** Not applicable (not merged or integrated).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
+
+### [Taku-OS/taku-os](https://github.com/Taku-OS/taku-os)
+
+| PR | Title | Status | In upstream main |
+|--:|---|---|---|
+| [#232](https://github.com/Taku-OS/taku-os/pull/232) | feat(opencode): OpenCode ACP runtime adapter and switcher contract (#231) | Closed, no verified integration | n/a |
+
+#### [Taku-OS/taku-os#232](https://github.com/Taku-OS/taku-os/pull/232): feat(opencode): OpenCode ACP runtime adapter and switcher contract (#231)
+
+- **Description:** _Not yet curated._
+- **GitHub status:** Closed, no verified integration (closed 2026-12-14, GitHub does not mark it merged); opened 2026-12-12; +1226 / −0 in 8 files.
+- **In upstream main:** Not applicable (not merged or integrated).
+- **Maintainer / reviewer:** No comment or review on the PR.
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 ### [willfaust/Madeira](https://github.com/willfaust/Madeira)
 
@@ -1227,7 +1296,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **Upstream commits:** [08bd6e0 (my commit, ancestor of main)](https://github.com/willfaust/Madeira/commit/08bd6e0bbaaeb678b37c0288c1ef4dfd97e7465d)
 - **Replacement / consolidation:** [#447 (replacement, closed)](https://github.com/willfaust/Madeira/pull/447); [#461 (merged integration)](https://github.com/willfaust/Madeira/pull/461)
 - **Note:** tests/x64/fixed-reserve.c is byte-identical on main; virtual_ios.c and the host check were edited later.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [willfaust/Madeira#399](https://github.com/willfaust/Madeira/pull/399): build: detect optional rusage diagnostic fields in the iOS SDK
 
@@ -1236,7 +1305,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
 - **Upstream commits:** [a24f19d on main](https://github.com/willfaust/Madeira/commit/a24f19d)
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [willfaust/Madeira#400](https://github.com/willfaust/Madeira/pull/400): vulkan: add an opt-in Windows x64 iOS route and reproduction fixtures
 
@@ -1247,7 +1316,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **Upstream commits:** [ac746ed (my commit, ancestor of main)](https://github.com/willfaust/Madeira/commit/ac746eda2f6de26da0156d445d904331ff7b1429); [7860030 (my merge of main, ancestor of main)](https://github.com/willfaust/Madeira/commit/786003017bf63218399324e1c368b5493133e1a2); [7ed32a9 = #462 integration commit on main](https://github.com/willfaust/Madeira/commit/7ed32a9be9e0729525b80d6bc726cc3a844ffaad)
 - **Replacement / consolidation:** [#454 (replacement, closed)](https://github.com/willfaust/Madeira/pull/454); [#462 (integration, closed; commit on main)](https://github.com/willfaust/Madeira/pull/462)
 - **Note:** Ancestry and file presence on main verified (build/vulkan-ios/*, tests/host/check-vulkan-*.py, tests/x64/vulkan-*.c). I did not verify that every line of the original route is unchanged, nor that the route runs in the current main build.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [willfaust/Madeira#451](https://github.com/willfaust/Madeira/pull/451): wine-pe: ship the registered TaskbarList COM server and add x64 activation coverage
 
@@ -1258,7 +1327,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **Upstream commits:** [a0cfe59 (my commit, ancestor of main)](https://github.com/willfaust/Madeira/commit/a0cfe594dc1533c96507e662502f976b2c0a7a47); [7ed32a9 = #462 integration commit on main](https://github.com/willfaust/Madeira/commit/7ed32a9be9e0729525b80d6bc726cc3a844ffaad)
 - **Replacement / consolidation:** [#444 (replacement, closed)](https://github.com/willfaust/Madeira/pull/444)
 - **Note:** explorerframe.dll, docs/TASKBARLIST.md, the host check and the x64 fixture are byte-identical on main. The device run in my own PR comment was on the original #451 package, not the integrated build.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [willfaust/Madeira#456](https://github.com/willfaust/Madeira/pull/456): vulkan: isolate the direct pipeline-cache export sizing fix and regression
 
@@ -1269,7 +1338,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **Upstream commits:** [2976e64 (my commit, ancestor of main)](https://github.com/willfaust/Madeira/commit/2976e6450520de092467f51cc5b796ea86ada046); [7ed32a9 = #462 integration commit on main](https://github.com/willfaust/Madeira/commit/7ed32a9be9e0729525b80d6bc726cc3a844ffaad)
 - **Replacement / consolidation:** [#462 (integration, closed; commit on main)](https://github.com/willfaust/Madeira/pull/462)
 - **Note:** All 8 files from my commit are byte-identical on main (verified by blob hash).
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [willfaust/Madeira#458](https://github.com/willfaust/Madeira/pull/458): docs: record Detroit iPad menu and interactive scene with screenshots
 
@@ -1278,7 +1347,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
 - **Upstream commits:** [fed7f6a on main](https://github.com/willfaust/Madeira/commit/fed7f6a)
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [willfaust/Madeira#465](https://github.com/willfaust/Madeira/pull/465): ntdll: decode UTF-8 launch folders before setting the Windows working directory
 
@@ -1289,7 +1358,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **Upstream commits:** [28ce806 (my commit, ancestor of main)](https://github.com/willfaust/Madeira/commit/28ce806af787222e65bb60e86c447ef04ace812e); [a9ce1d4 = #461 (merged) on main](https://github.com/willfaust/Madeira/commit/a9ce1d403b608108a141a260dccefe73cde940b4)
 - **Replacement / consolidation:** [#461 (merged integration PR, not mine)](https://github.com/willfaust/Madeira/pull/461); [#462](https://github.com/willfaust/Madeira/pull/462)
 - **Note:** Docs and fixture are byte-identical on main; env_ios.c was edited later (including by #471).
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [willfaust/Madeira#471](https://github.com/willfaust/Madeira/pull/471): ntdll: reserve enough startup storage for long working directories
 
@@ -1299,7 +1368,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **Maintainer / reviewer:** [Maintainer: squashed onto main as 16b3382b, authorship and sign-off kept.](https://github.com/willfaust/Madeira/pull/471#issuecomment-6461227579)
 - **Upstream commits:** [16b3382 (author: me, ancestor of main)](https://github.com/willfaust/Madeira/commit/16b3382b95c1f4500b4efcb00619483974a83f78)
 - **Note:** Closed by hand because its branch history contained the #461 draft head.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [willfaust/Madeira#472](https://github.com/willfaust/Madeira/pull/472): steam: avoid automatic cloud transfers for unreadable local saves
 
@@ -1309,7 +1378,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **Maintainer / reviewer:** [Maintainer: squashed onto main as 0b4eee5a, authorship and sign-off kept.](https://github.com/willfaust/Madeira/pull/472#issuecomment-6461228278)
 - **Upstream commits:** [0b4eee5 (author: me, ancestor of main)](https://github.com/willfaust/Madeira/commit/0b4eee5a6ca891b824c2f487438c347c780d5509)
 - **Note:** Closed by hand for the same reason as #471.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [willfaust/Madeira#473](https://github.com/willfaust/Madeira/pull/473): runtime: release task and copied values in entitlement checks
 
@@ -1318,7 +1387,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **In upstream `main`:** Yes, by curated evidence below; cited commits re-checked as reachable from `main`.
 - **Maintainer / reviewer:** [Maintainer: on main as dab079b7, part of wave 6 (c3279921); closed because stacked commits were already on main.](https://github.com/willfaust/Madeira/pull/473#issuecomment-6567717620)
 - **Upstream commits:** [dab079b (author: me, ancestor of main)](https://github.com/willfaust/Madeira/commit/dab079b70bba7e2b37e3c7f7326130c503fb2ead)
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [willfaust/Madeira#486](https://github.com/willfaust/Madeira/pull/486): steam: propagate local depot write errors without retrying healthy CDNs
 
@@ -1326,7 +1395,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-02; opened 2026-10-29; +147 / −4 in 2 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [willfaust/Madeira#501](https://github.com/willfaust/Madeira/pull/501): move: log an original that cannot be removed after a verified copy
 
@@ -1334,7 +1403,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-02; opened 2026-10-31; +7 / −1 in 1 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [willfaust/Madeira#502](https://github.com/willfaust/Madeira/pull/502): vulkan: expose the complete experimental source profile and reproduction artifacts
 
@@ -1343,7 +1412,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **In upstream main:** Not applicable (not merged or integrated).
 - **Maintainer / reviewer:** No comment or review on the PR.
 - **Note:** Experimental draft; no integration claimed.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [willfaust/Madeira#544](https://github.com/willfaust/Madeira/pull/544): README: say how to add a game after installing
 
@@ -1351,7 +1420,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Merged on 2026-11-05; opened 2026-11-02; +5 / −0 in 1 files.
 - **In upstream `main`:** Yes, the merge commit is reachable from `main` (checked via the compare API).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 #### [willfaust/Madeira#605](https://github.com/willfaust/Madeira/pull/605): Translations: 21 short Settings, library and achievements texts in the six languages
 
@@ -1359,7 +1428,7 @@ A maintainer's thanks, or a PR simply being closed, is never treated as integrat
 - **GitHub status:** Open; opened 2026-11-10; +856 / −16 in 1 files.
 - **In upstream main:** Not applicable (not merged or integrated).
 - **Maintainer / reviewer:** No comment or review on the PR.
-- **Last verified:** 2026-11-02 (curated notes) / 2026-12-07 (live status)
+- **Last verified:** 2026-11-02 (curated notes) / 2026-12-15 (live status)
 
 <!-- END GENERATED:external -->
 
