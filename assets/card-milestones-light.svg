@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 272 184" width="272" height="184" role="img" aria-label="Milestones and Awards">
+  <defs>
+    <style>
+      .eyebrow { font: 600 10.5px/1 ui-monospace, SFMono-Regular, Menlo, monospace; fill: #64748b; letter-spacing: 0.08em; }
+      .k { font: 500 12.5px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #475569; }
+      .v { font: 700 12.5px/1 ui-monospace, SFMono-Regular, Menlo, monospace; fill: #0f172a; }
+      .cta { font: 600 11.5px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #1d4ed8; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="270" height="182" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="20" y="28" class="eyebrow">MILESTONES</text>
+  <text x="20" y="56" class="k">Hackathon Prizes</text>
+  <text x="252" y="56" text-anchor="end" class="v" fill="#b45309">4 wins</text>
+  <text x="20" y="82" class="k">Kaggle Santa 2026</text>
+  <text x="252" y="82" text-anchor="end" class="v" fill="#1d4ed8">Top 10.2%</text>
+  <text x="20" y="108" class="k">Zenodo Papers</text>
+  <text x="252" y="108" text-anchor="end" class="v">4 DOIs</text>
+  <text x="20" y="134" class="k">pypdf Advisory</text>
+  <text x="252" y="134" text-anchor="end" class="v" fill="#0d7a52">GHSA</text>
+  <text x="20" y="168" class="cta">See full experience →</text>
+</svg>

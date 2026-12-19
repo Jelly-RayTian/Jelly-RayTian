@@ -20,13 +20,41 @@ English · [简体中文](#-中文简介)
 
 ---
 
-<a href="https://jelly-raytian.github.io/open-source/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/overview-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/overview-light.svg" />
-    <img src="./assets/overview-light.svg" alt="Ray Tian open-source, milestones and languages" width="100%" />
-  </picture>
-</a>
+<p align="center">
+  <a href="https://jelly-raytian.github.io/open-source/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-oss-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-oss-light.svg" />
+      <img src="./assets/card-oss-light.svg" alt="Open Source: 114 merged PRs" width="32%" />
+    </picture>
+  </a>
+  <a href="https://jelly-raytian.github.io/experience/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-milestones-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-milestones-light.svg" />
+      <img src="./assets/card-milestones-light.svg" alt="Milestones and Awards" width="32%" />
+    </picture>
+  </a>
+  <a href="https://github.com/Jelly-RayTian?tab=repositories">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-langs-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-langs-light.svg" />
+      <img src="./assets/card-langs-light.svg" alt="Languages and Repositories" width="32%" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <sub>
+    <strong>Inspect PRs directly:</strong>
+    <a href="https://github.com/PDFCraftTool/pdfcraft/pulls?q=author%3AJelly-RayTian">PDFCraft (39)</a> ·
+    <a href="https://github.com/willfaust/Madeira/pulls?q=author%3AJelly-RayTian">Madeira</a> ·
+    <a href="https://github.com/Leviidev/Henge/pulls?q=author%3AJelly-RayTian">Henge</a> ·
+    <a href="https://github.com/DaKheera47/job-ops/pulls?q=author%3AJelly-RayTian">job-ops</a> ·
+    <a href="./OPEN_SOURCE_CONTRIBUTIONS.md">Full PR Ledger →</a> ·
+    <a href="./CASE_STUDIES.md">Case Studies →</a>
+  </sub>
+</p>
 
 ### What I'm Building & Researching
 
