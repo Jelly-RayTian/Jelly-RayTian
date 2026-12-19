@@ -145,6 +145,6 @@ Verified against GitHub and upstream `main` history. Each pull request is counte
 
 ### 🇨🇳 中文简介
 
-目前在 **滑铁卢大学（University of Waterloo）** 读数学荣誉学士（Co-op），关注软件工程、数据分析和量化问题求解。平时喜欢把具体痛点做成能用的工具，给开源项目修 bug，也折腾数论形式化证明和底层系统。代码之外打**乒乓球**、下**围棋**、弹**钢琴**，玩 **osu!mania**，并在 Bilibili 持续运营自媒体账号（300 万+ 播放）。
+目前在 **滑铁卢大学（University of Waterloo）** 读数学荣誉学士（Co-op），关注软件工程、数据分析、量化和LLM。平时喜欢给开源项目修 bug，也折腾数论形式化证明和底层系统。代码之外打**乒乓球**、下**围棋**、弹**钢琴**，玩 **osu!mania**，并在 Bilibili 持续运营自媒体账号（300 万+ 播放）。
 
 完整中文作品集与开源记录见：**[jelly-raytian.github.io/zh/](https://jelly-raytian.github.io/zh/)**
