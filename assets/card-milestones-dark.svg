@@ -12,7 +12,7 @@
   <text x="20" y="56" class="k">Hackathon Prizes</text>
   <text x="252" y="56" text-anchor="end" class="v" fill="#fbbf24">4 wins</text>
   <text x="20" y="82" class="k">Kaggle Santa 2026</text>
-  <text x="252" y="82" text-anchor="end" class="v" fill="#7cc4ff">Top 10.2%</text>
+  <text x="252" y="82" text-anchor="end" class="v" fill="#7cc4ff">Top 5.7%</text>
   <text x="20" y="108" class="k">Zenodo Papers</text>
   <text x="252" y="108" text-anchor="end" class="v">4 DOIs</text>
   <text x="20" y="134" class="k">pypdf Advisory</text>
