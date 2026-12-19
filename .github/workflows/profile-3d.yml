@@ -20,6 +20,29 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+      - name: Hide star and fork stats in generated SVGs
+        run: |
+          python3 - <<'PY'
+          import pathlib
+          import re
+
+          # The generator places the star/fork icons and counts at fixed
+          # footer positions; remove those elements from every variant.
+          patterns = [
+              r'<g transform="translate\(608, 802\), scale\(2\)">.*?</g>',
+              r'<g transform="translate\(736, 802\), scale\(2\)">.*?</g>',
+              r'<text[^>]* x="650" y="830"[^>]*>.*?</text>',
+              r'<text[^>]* x="772" y="830"[^>]*>.*?</text>',
+          ]
+          for path in sorted(pathlib.Path("profile-3d-contrib").glob("*.svg")):
+              svg = path.read_text(encoding="utf-8")
+              stripped = svg
+              for pattern in patterns:
+                  stripped = re.sub(pattern, "", stripped, flags=re.DOTALL)
+              if stripped != svg:
+                  path.write_text(stripped, encoding="utf-8")
+                  print(f"Stripped star/fork stats from {path}")
+          PY
       - name: Commit 3D contribution SVGs
         run: |
           git config user.name "github-actions[bot]"
