@@ -1,32 +1,85 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 132" width="800" height="132" role="img" aria-label="Hey, I'm Ray — Honours Mathematics (Co-op) at the University of Waterloo">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 206" width="840" height="206" role="img" aria-label="Ray Tian — Honours Mathematics (Co-op) at the University of Waterloo">
   <defs>
-    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#3b82f6">
-        <animate attributeName="stop-color" values="#3b82f6;#6366f1;#10b981;#3b82f6" dur="8s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="50%" stop-color="#6366f1">
-        <animate attributeName="stop-color" values="#6366f1;#10b981;#3b82f6;#6366f1" dur="8s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="100%" stop-color="#10b981">
-        <animate attributeName="stop-color" values="#10b981;#3b82f6;#6366f1;#10b981" dur="8s" repeatCount="indefinite"/>
-      </stop>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141b29"/>
+      <stop offset="55%" stop-color="#192234"/>
+      <stop offset="100%" stop-color="#131c28"/>
     </linearGradient>
+    <radialGradient id="glow1" cx="16%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="86%" cy="78%" r="50%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="stroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#a78bfa" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.5"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#94a3b8" fill-opacity="0.14"/>
+    </pattern>
     <style>
-      .title { font: 800 54px/1.1 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; letter-spacing: -0.03em; }
-      .sub { font: 500 18px/1.4 ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #8b949e; letter-spacing: 0.01em; }
-      .wave { transform-origin: 545px 62px; animation: wave 2.4s ease-in-out infinite; display: inline-block; }
-      @keyframes wave {
-        0%, 60%, 100% { transform: rotate(0deg); }
-        10%, 30% { transform: rotate(16deg); }
-        20% { transform: rotate(-10deg); }
-        40% { transform: rotate(-6deg); }
-        50% { transform: rotate(10deg); }
-      }
+      .pill { font: 500 12px/1 ui-monospace, SFMono-Regular, Menlo, monospace; fill: #7cc4ff; }
+      .name { font: 700 44px/1 Georgia, "Iowan Old Style", "Times New Roman", serif; fill: #f8fafc; letter-spacing: -0.02em; }
+      .sub { font: 500 15.5px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #cbd5e1; }
+      .meta { font: 500 12.5px/1 ui-monospace, SFMono-Regular, Menlo, monospace; fill: #94a3b8; }
+      .pulse { animation: pulse 3.4s ease-in-out infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
     </style>
   </defs>
-  <text x="380" y="68" text-anchor="middle" class="title" fill="url(#g)">Hey, I'm Ray</text>
-  <g class="wave">
-    <text x="548" y="66" font-size="44">👋</text>
+
+  <!-- Card Frame -->
+  <rect x="1.5" y="1.5" width="837" height="203" rx="18" fill="url(#bg)" stroke="url(#stroke)" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="837" height="203" rx="18" fill="url(#grid)"/>
+  <rect x="1.5" y="1.5" width="837" height="203" rx="18" fill="url(#glow1)"/>
+  <rect x="1.5" y="1.5" width="837" height="203" rx="18" fill="url(#glow2)"/>
+
+  <!-- Right Motif: Minimalist Weiqi (Go) Board Corner + Math Curve -->
+  <g transform="translate(618, 28)" opacity="0.9">
+    <!-- Subtle board grid 5x5 -->
+    <g stroke="#94a3b8" stroke-opacity="0.22" stroke-width="1">
+      <line x1="0" y1="0" x2="176" y2="0"/>
+      <line x1="0" y1="36" x2="176" y2="36"/>
+      <line x1="0" y1="72" x2="176" y2="72"/>
+      <line x1="0" y1="108" x2="176" y2="108"/>
+      <line x1="0" y1="144" x2="176" y2="144"/>
+      <line x1="0" y1="0" x2="0" y2="144"/>
+      <line x1="44" y1="0" x2="44" y2="144"/>
+      <line x1="88" y1="0" x2="88" y2="144"/>
+      <line x1="132" y1="0" x2="132" y2="144"/>
+      <line x1="176" y1="0" x2="176" y2="144"/>
+    </g>
+    <!-- Star point -->
+    <circle cx="88" cy="72" r="2.5" fill="#94a3b8" fill-opacity="0.5"/>
+    <!-- Elegant math curve sweeping across -->
+    <path d="M -8 134 C 38 128, 66 26, 114 58 C 142 76, 158 18, 184 10" fill="none" stroke="#7cc4ff" stroke-opacity="0.45" stroke-width="1.6" stroke-dasharray="4 4"/>
+    <!-- Go stones (dark obsidian & luminous ivory) -->
+    <circle cx="44" cy="36" r="12" fill="#0b101b" stroke="#64748b" stroke-width="1.2"/>
+    <circle cx="40" cy="32" r="3" fill="#ffffff" fill-opacity="0.18"/>
+
+    <circle cx="88" cy="72" r="12" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1"/>
+    <circle cx="84" cy="68" r="3.2" fill="#ffffff" fill-opacity="0.8"/>
+
+    <circle cx="132" cy="36" r="12" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1"/>
+    <circle cx="128" cy="32" r="3.2" fill="#ffffff" fill-opacity="0.8"/>
+
+    <circle cx="132" cy="108" r="12" fill="#0b101b" stroke="#64748b" stroke-width="1.2"/>
+    <circle cx="128" cy="104" r="3" fill="#ffffff" fill-opacity="0.18"/>
+
+    <!-- Glowing accent stone (latest move marker) -->
+    <circle cx="88" cy="108" r="12" fill="#1e293b" stroke="#34d399" stroke-width="1.6"/>
+    <circle cx="88" cy="108" r="4.5" fill="#34d399" class="pulse"/>
   </g>
-  <text x="400" y="108" text-anchor="middle" class="sub">Honours Mathematics (Co-op) · University of Waterloo</text>
+
+  <!-- Left Content -->
+  <rect x="38" y="30" width="236" height="24" rx="12" fill="#60a5fa" fill-opacity="0.12" stroke="#60a5fa" stroke-opacity="0.28" stroke-width="1"/>
+  <circle cx="52" cy="42" r="3.5" fill="#34d399" class="pulse"/>
+  <text x="64" y="46" class="pill">~/uwaterloo/honours-math</text>
+
+  <text x="38" y="106" class="name">Ray Tian</text>
+  <text x="38" y="138" class="sub">Building practical software · Formalizing math in Lean 4 · Fixing real bugs</text>
+  <text x="38" y="172" class="meta">Waterloo, ON  ·  Math Co-op  ·  Open Source  ·  Security  ·  Weiqi &amp; Table Tennis</text>
 </svg>

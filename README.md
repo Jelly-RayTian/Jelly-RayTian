@@ -1,52 +1,59 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="Hey, I'm Ray — Honours Mathematics (Co-op) at the University of Waterloo" width="100%" />
-
-English | [简体中文](./README.zh-CN.md)
-
-![Profile Views](https://komarev.com/ghpvc/?username=Jelly-RayTian&style=flat-square&color=3b82f6)
-
-</div>
-
----
-
-### 👨‍💻 About me
-
-- 🎓 Honours Mathematics (Co-op) student at the **University of Waterloo**
-- 🏆 **4 Hackathon Prizes (Nov 2026)** — **1st** ([Stasis](https://github.com/ItsMyHack/Stasis)), **2nd** ([DataNexus](https://github.com/ItsMyHack/DataNexus)), **3rd** ([CivicVerse](https://github.com/ItsMyHack/CivicVerse)) at K-Dub Hacks 2026 · **Winner** ([Exodus](https://devpost.com/software/exodus-czjiq5)) at CIVIC Hack 2026
-- 🧩 [**WatDesk**](https://github.com/Jelly-RayTian/WatDesk) ![Stars](https://img.shields.io/github/stars/Jelly-RayTian/WatDesk?style=flat-square&label=%E2%98%85&color=f59e0b) — Edge extension unifying Waterloo LEARN, Crowdmark & Odyssey deadlines with Google Calendar sync
-- 🧠 [**ctxport**](https://github.com/Memoryport/ctxport) ![Stars](https://img.shields.io/github/stars/Memoryport/ctxport?style=flat-square&label=%E2%98%85&color=f59e0b) — Local-first Python CLI & MCP server for migrating conversation history and structured memory across AI assistants
-- 🛡️ **Security & Research** — Credited reporter on [`py-pdf/pypdf` GHSA-rv89-cpj4-746j](https://github.com/py-pdf/pypdf/security/advisories/GHSA-rv89-cpj4-746j) · 3 Zenodo preprints (AI memory & Lean 4 number theory) · Kaggle Santa 2026 **Top 10.2%**
-- 🏓 Outside of code: table tennis, Go (Weiqi), piano, osu!mania & running a Bilibili channel (3M+ plays)
-
-### 🤝 Connect with me
-
-[![Website](https://img.shields.io/badge/WEBSITE-111827?style=for-the-badge&logo=astro&logoColor=white)](https://jelly-raytian.github.io/)
-[![中文版](https://img.shields.io/badge/中文主页-374151?style=for-the-badge)](https://jelly-raytian.github.io/zh/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ray-tian-604726444/)
-[![Security](https://img.shields.io/badge/SECURITY-0D7A52?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://jelly-raytian.github.io/security/)
-
----
-
-### 🛠️ Stuff I use
-
-<div align="center">
-
-[![Tech Stack](https://skillicons.dev/icons?i=ts,js,react,py,c,cpp,swift,rust,astro,vite,git,github,githubactions,vscode,sqlite,linux&perline=8)](https://jelly-raytian.github.io/#skills)
-
-</div>
-
----
-
-### 📊 My GitHub
-
-<div align="center">
-
-<a href="https://jelly-raytian.github.io/open-source/">
-  <img src="./assets/overview.svg" alt="Ray Tian GitHub and Open-Source Stats" width="100%" />
+<a href="https://jelly-raytian.github.io/">
+  <img src="./assets/hero.svg" alt="Ray Tian — Honours Mathematics (Co-op) at the University of Waterloo" width="100%" />
 </a>
 
+<br />
+
+English · [简体中文](./README.zh-CN.md)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-jelly--raytian.github.io-1e293b?style=flat-square&logo=astro&logoColor=7cc4ff)](https://jelly-raytian.github.io/)
+[![中文主页](https://img.shields.io/badge/中文版-/zh/-1e293b?style=flat-square)](https://jelly-raytian.github.io/zh/)
+[![Security](https://img.shields.io/badge/Security-GHSA%20Advisories-14532d?style=flat-square)](https://jelly-raytian.github.io/security/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ray%20Tian-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ray-tian-604726444/)
+![Views](https://komarev.com/ghpvc/?username=Jelly-RayTian&style=flat-square&color=3b82f6&label=VIEWS)
+
 </div>
+
+---
+
+<div align="center">
+  <a href="https://jelly-raytian.github.io/open-source/">
+    <img src="./assets/overview.svg" alt="Ray Tian open-source, milestones and languages bento" width="100%" />
+  </a>
+</div>
+
+---
+
+### What I'm Building & Researching
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>🧩 <a href="https://github.com/Jelly-RayTian/WatDesk">WatDesk</a></strong> &nbsp;<img src="https://img.shields.io/github/stars/Jelly-RayTian/WatDesk?style=flat-square&label=%E2%98%85&color=fbbf24" alt="WatDesk stars" /><br />
+      Local-first Edge extension unifying Waterloo LEARN, Crowdmark &amp; Odyssey deadlines with optional Google Calendar sync (TypeScript, React · live on Edge Add-ons).
+    </td>
+    <td width="50%" valign="top">
+      <strong>🧠 <a href="https://github.com/Memoryport/ctxport">ctxport</a></strong> &nbsp;<img src="https://img.shields.io/github/stars/Memoryport/ctxport?style=flat-square&label=%E2%98%85&color=fbbf24" alt="ctxport stars" /><br />
+      Local-first Python CLI &amp; MCP server for migrating conversation history and coverage-checked structured memory across AI assistants.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>📐 Math &amp; Formal Verification</strong><br />
+      Published Zenodo preprints with Lean 4 formalizations: <a href="https://doi.org/10.5281/zenodo.24671123">OEIS A340896</a> &amp; <a href="https://doi.org/10.5281/zenodo.24670719">OEIS A245212</a>, plus <a href="https://doi.org/10.5281/zenodo.25234089">AI Memory Migration</a> &amp; <a href="https://doi.org/10.5281/zenodo.24096966">Madeira Diagnostics</a>.
+    </td>
+    <td width="50%" valign="top">
+      <strong>🏆 Hackathons &amp; Security</strong><br />
+      <strong>K-Dub Hacks 2026</strong> (1st <a href="https://github.com/ItsMyHack/Stasis">Stasis</a> · 2nd <a href="https://github.com/ItsMyHack/DataNexus">DataNexus</a> · 3rd <a href="https://github.com/ItsMyHack/CivicVerse">CivicVerse</a>) · <strong>CIVIC Hack 2026</strong> Winner (<a href="https://devpost.com/software/exodus-czjiq5">Exodus</a>) · Credited on <a href="https://github.com/py-pdf/pypdf/security/advisories/GHSA-rv89-cpj4-746j">pypdf GHSA-rv89-cpj4-746j</a>.
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,py,c,cpp,swift,rust,astro,vite,git,github,githubactions,sqlite,linux&perline=15" height="34" alt="Tech Stack" />
+</p>
 
 <details>
 <summary><strong>Full Open-Source Contribution Ledger &amp; Selected PRs</strong></summary>
@@ -72,7 +79,7 @@ Verified against GitHub and upstream `main` history. Each pull request is counte
 
 ---
 
-### 🐍 My commits, as snake food
+### ♟️ Contribution Activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jelly-RayTian/Jelly-RayTian/output/github-contribution-grid-snake-dark.svg" />

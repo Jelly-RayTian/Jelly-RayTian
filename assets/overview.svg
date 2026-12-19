@@ -1,73 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 236" width="840" height="236" role="img" aria-label="Ray Tian GitHub stats and languages overview">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 198" width="840" height="198" role="img" aria-label="Ray Tian bento statistics">
   <defs>
-    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#3b82f6"/>
-      <stop offset="50%" stop-color="#6366f1"/>
-      <stop offset="100%" stop-color="#10b981"/>
-    </linearGradient>
-    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#121722"/>
-      <stop offset="100%" stop-color="#0b0e14"/>
+    <linearGradient id="cbg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1b2434"/>
+      <stop offset="100%" stop-color="#141b29"/>
     </linearGradient>
     <style>
-      .h { font: 700 17px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #f3f4f6; }
-      .k { font: 500 13.5px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #9ca3af; }
-      .v { font: 700 14.5px/1 ui-monospace, SFMono-Regular, Menlo, monospace; fill: #f9fafb; }
-      .l { font: 500 13px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #d1d5db; }
-      .dot { font-size: 13px; }
+      .eyebrow { font: 600 11px/1 ui-monospace, SFMono-Regular, Menlo, monospace; fill: #94a3b8; letter-spacing: 0.08em; }
+      .big { font: 700 44px/1 Georgia, "Iowan Old Style", serif; fill: #f8fafc; }
+      .bigSub { font: 500 13px/1.3 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #cbd5e1; }
+      .k { font: 500 12.5px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #94a3b8; }
+      .v { font: 700 13.5px/1 ui-monospace, SFMono-Regular, Menlo, monospace; fill: #f1f5f9; }
+      .leg { font: 500 12px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #cbd5e1; }
     </style>
   </defs>
 
-  <!-- Left Card: GitHub & Open-Source Stats -->
-  <rect x="2" y="2" width="406" height="232" rx="14" fill="url(#cardBg)" stroke="url(#borderGrad)" stroke-width="2"/>
-  <text x="24" y="36" class="h">GitHub &amp; Open-Source Stats</text>
+  <!-- Panel 1: Open-Source Impact (Left, 266px) -->
+  <rect x="1" y="1" width="266" height="196" rx="15" fill="url(#cbg)" stroke="#94a3b8" stroke-opacity="0.22" stroke-width="1.2"/>
+  <text x="22" y="30" class="eyebrow">OPEN SOURCE</text>
+  <text x="22" y="84" class="big">114</text>
+  <text x="108" y="80" class="bigSub" fill="#34d399">merged PRs</text>
+  <text x="22" y="110" class="k">138 external PRs · 8 in main via maintainer</text>
+  <!-- Segmented PR bar -->
+  <rect x="22" y="128" width="222" height="8" rx="4" fill="#0f172a"/>
+  <rect x="22" y="128" width="183" height="8" rx="4" fill="#34d399"/>
+  <rect x="207" y="128" width="13" height="8" rx="2" fill="#86efac"/>
+  <rect x="222" y="128" width="22" height="8" rx="3" fill="#60a5fa"/>
+  <text x="22" y="162" class="k">PDFCraft · Madeira · Henge · job-ops</text>
+  <text x="22" y="180" class="k" fill="#7cc4ff">jelly-raytian.github.io/open-source</text>
 
-  <text x="24" y="76" class="k">External Pull Requests</text>
-  <text x="384" y="76" text-anchor="end" class="v">138</text>
+  <!-- Panel 2: Milestones (Middle, 274px) -->
+  <rect x="283" y="1" width="274" height="196" rx="15" fill="url(#cbg)" stroke="#94a3b8" stroke-opacity="0.22" stroke-width="1.2"/>
+  <text x="304" y="30" class="eyebrow">MILESTONES</text>
 
-  <text x="24" y="110" class="k">Officially Merged PRs</text>
-  <text x="384" y="110" text-anchor="end" class="v" fill="#4ade9a">114</text>
+  <text x="304" y="64" class="k">Hackathon Prizes (Nov 2026)</text>
+  <text x="536" y="64" text-anchor="end" class="v" fill="#fbbf24">4 wins</text>
 
-  <text x="24" y="144" class="k">Public Repositories</text>
-  <text x="384" y="144" text-anchor="end" class="v">55</text>
+  <text x="304" y="96" class="k">Kaggle Santa 2026</text>
+  <text x="536" y="96" text-anchor="end" class="v" fill="#7cc4ff">Top 10.2%</text>
 
-  <text x="24" y="178" class="k">Total Stars (Own Repos)</text>
-  <text x="384" y="178" text-anchor="end" class="v" fill="#f5c451">19</text>
+  <text x="304" y="128" class="k">Zenodo Preprints &amp; Report</text>
+  <text x="536" y="128" text-anchor="end" class="v">4 DOIs</text>
 
-  <text x="24" y="212" class="k">Hackathon Wins (Nov 2026)</text>
-  <text x="384" y="212" text-anchor="end" class="v" fill="#7ca8ff">4</text>
+  <text x="304" y="160" class="k">Security Advisory (pypdf)</text>
+  <text x="536" y="160" text-anchor="end" class="v" fill="#34d399">GHSA</text>
 
-  <!-- Right Card: Languages by Repo -->
-  <rect x="432" y="2" width="406" height="232" rx="14" fill="url(#cardBg)" stroke="url(#borderGrad)" stroke-width="2"/>
-  <text x="454" y="36" class="h">Languages by Repo</text>
+  <text x="304" y="184" class="k">Euclid Math Contest 2025</text>
+  <text x="536" y="184" text-anchor="end" class="v">83 / 100</text>
 
-  <!-- TypeScript: 10 -->
-  <text x="454" y="76" class="l">TypeScript</text>
-  <rect x="556" y="65" width="214" height="10" rx="5" fill="#1e293b"/>
-  <rect x="556" y="65" width="214" height="10" rx="5" fill="#3178c6"/>
-  <text x="814" y="76" text-anchor="end" class="v">10</text>
+  <!-- Panel 3: Top Languages (Right, 266px) -->
+  <rect x="573" y="1" width="266" height="196" rx="15" fill="url(#cbg)" stroke="#94a3b8" stroke-opacity="0.22" stroke-width="1.2"/>
+  <text x="594" y="30" class="eyebrow">OWN REPOS · LANGUAGES</text>
+  <text x="594" y="60" class="bigSub">55 public repos · 19 ★</text>
 
-  <!-- JavaScript: 7 -->
-  <text x="454" y="110" class="l">JavaScript</text>
-  <rect x="556" y="99" width="214" height="10" rx="5" fill="#1e293b"/>
-  <rect x="556" y="99" width="150" height="10" rx="5" fill="#f1e05a"/>
-  <text x="814" y="110" text-anchor="end" class="v">7</text>
+  <!-- Stacked multi-language bar (total 24 tagged own repos) -->
+  <g transform="translate(594, 76)">
+    <rect x="0" y="0" width="224" height="10" rx="5" fill="#0f172a"/>
+    <rect x="0" y="0" width="93" height="10" rx="5" fill="#3178c6"/>
+    <rect x="95" y="0" width="65" height="10" rx="2" fill="#f1e05a"/>
+    <rect x="162" y="0" width="28" height="10" rx="2" fill="#3b82f6"/>
+    <rect x="192" y="0" width="18" height="10" rx="2" fill="#dea584"/>
+    <rect x="212" y="0" width="12" height="10" rx="4" fill="#34d399"/>
+  </g>
 
-  <!-- Python: 3 -->
-  <text x="454" y="144" class="l">Python</text>
-  <rect x="556" y="133" width="214" height="10" rx="5" fill="#1e293b"/>
-  <rect x="556" y="133" width="64" height="10" rx="5" fill="#3572a5"/>
-  <text x="814" y="144" text-anchor="end" class="v">3</text>
+  <!-- Legend 2 columns -->
+  <circle cx="600" cy="114" r="4.5" fill="#3178c6"/>
+  <text x="612" y="118" class="leg">TypeScript (10)</text>
 
-  <!-- Rust: 2 -->
-  <text x="454" y="178" class="l">Rust</text>
-  <rect x="556" y="167" width="214" height="10" rx="5" fill="#1e293b"/>
-  <rect x="556" y="167" width="43" height="10" rx="5" fill="#dea584"/>
-  <text x="814" y="178" text-anchor="end" class="v">2</text>
+  <circle cx="724" cy="114" r="4.5" fill="#f1e05a"/>
+  <text x="736" y="118" class="leg">JavaScript (7)</text>
 
-  <!-- HTML / Obj-C / C / Swift -->
-  <text x="454" y="212" class="l">HTML / Obj-C</text>
-  <rect x="556" y="201" width="214" height="10" rx="5" fill="#1e293b"/>
-  <rect x="556" y="201" width="43" height="10" rx="5" fill="#4ade9a"/>
-  <text x="814" y="212" text-anchor="end" class="v">2</text>
+  <circle cx="600" cy="142" r="4.5" fill="#3b82f6"/>
+  <text x="612" y="146" class="leg">Python (3)</text>
+
+  <circle cx="724" cy="142" r="4.5" fill="#dea584"/>
+  <text x="736" y="146" class="leg">Rust (2)</text>
+
+  <circle cx="600" cy="170" r="4.5" fill="#34d399"/>
+  <text x="612" y="174" class="leg">HTML / Obj-C / C / Swift</text>
 </svg>
