@@ -111,11 +111,13 @@ Verified against GitHub and upstream `main` history. Each pull request is counte
 
 ### 📐 Daily Math
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/daily-math-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/daily-math-light.svg" />
-  <img src="./assets/daily-math-light.svg" alt="Daily Math Theorem" width="100%" />
-</picture>
+<!-- BEGIN DAILY_MATH -->
+> **Fundamental Theorem of Arithmetic** · *Number Theory* · `2026-12-19`
+>
+> $$n = \prod_{i=1}^{k} p_i^{e_i} \quad (\text{unique up to order for every } n > 1)$$
+>
+> _Turns multiplicative functions like τ(n) and σ(n) into prime-power products._
+<!-- END DAILY_MATH -->
 
 ---
 
