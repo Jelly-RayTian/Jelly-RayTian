@@ -109,6 +109,26 @@ Verified against GitHub and upstream `main` history. Each pull request is counte
 
 ---
 
+### 📐 Daily Math
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/daily-math-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/daily-math-light.svg" />
+  <img src="./assets/daily-math-light.svg" alt="Daily Math Theorem" width="100%" />
+</picture>
+
+---
+
+### 🏔️ 3D Contribution Graph
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
+  <img src="./profile-3d-contrib/profile-green-animate.svg" alt="3D GitHub Contribution Graph" width="100%" />
+</picture>
+
+---
+
 ### ♟️ Contribution Activity
 
 <a href="https://jelly-raytian.github.io/open-source/">
