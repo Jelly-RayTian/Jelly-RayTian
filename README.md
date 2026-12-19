@@ -1,12 +1,37 @@
-# Ray Tian
+<div align="center">
 
-Honours Mathematics (Co-operative Program) student at the **University of Waterloo**, interested in **software engineering, data science and quantitative development**. I build small, careful tools and contribute fixes to open-source projects, with an emphasis on reproducing a bug first and testing the fix.
+# Hi, I'm Ray Tian
 
-**Hackathon wins (November 2026):**
-- **[K-Dub Hacks 2026](https://kdubhacks.com/recap)** (48 hours, Waterloo, 41 projects): **1st** in Track 3 with [Stasis](https://github.com/ItsMyHack/Stasis), **2nd** in Track 2 with [DataNexus](https://github.com/ItsMyHack/DataNexus), **3rd** in Track 4 with [CivicVerse](https://github.com/ItsMyHack/CivicVerse); two-person team with Jun Xi Ni.
-- **[CIVIC Hack 2026](https://civic-hack-2026.devpost.com/)** (Future Cities Institute, University of Waterloo): **Winner, Best Storytelling and Visualizations** with [Exodus](https://devpost.com/software/exodus-czjiq5), a four-person team project.
+**Honours Mathematics (Co-op) at the University of Waterloo**  
+Software engineering · Data & quantitative analysis · Open-source contributor
 
-**Portfolio:** [jelly-raytian.github.io](https://jelly-raytian.github.io/) · [中文](https://jelly-raytian.github.io/zh/)
+English | [简体中文](./README.zh-CN.md)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-jelly--raytian.github.io-111827?style=flat-square)](https://jelly-raytian.github.io/)
+[![中文主页](https://img.shields.io/badge/中文版-/zh/-374151?style=flat-square)](https://jelly-raytian.github.io/zh/)
+[![Security](https://img.shields.io/badge/Security-Advisories-0D7A52?style=flat-square)](https://jelly-raytian.github.io/security/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ray%20Tian-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ray-tian-604726444/)
+
+</div>
+
+---
+
+I build practical tools, fix real bugs in open-source software (reproduce first, test thoroughly), and explore math, data, and systems. Outside of code, I play **table tennis**, **Go (Weiqi)**, and **piano**, and enjoy **osu!mania**.
+
+### Highlights
+
+- **Hackathons (Nov 2026)**
+  - **[K-Dub Hacks 2026](https://kdubhacks.com/recap)** (48h, Waterloo, 41 projects) — **1st** in Track 3 ([Stasis](https://github.com/ItsMyHack/Stasis)), **2nd** in Track 2 ([DataNexus](https://github.com/ItsMyHack/DataNexus)), **3rd** in Track 4 ([CivicVerse](https://github.com/ItsMyHack/CivicVerse)); two-person team with Jun Xi Ni.
+  - **[CIVIC Hack 2026](https://civic-hack-2026.devpost.com/)** (Future Cities Institute, UW) — **Winner, Best Storytelling & Visualizations** with [Exodus](https://devpost.com/software/exodus-czjiq5).
+- **Competitions**
+  - **[Kaggle · Santa 2026](https://www.kaggle.com/competitions/santa-2026)** — Team captain (`Waterloo Hackers`), **Top 10.2%** (672 / 6,611 teams).
+  - **Euclid Mathematics Contest 2025** — **83 / 100**.
+- **Research & Security**
+  - **Zenodo Preprints** — [AI Assistant Memory Migration](https://doi.org/10.5281/zenodo.25234089) · [OEIS A340896 Proof & Lean 4](https://doi.org/10.5281/zenodo.24671123) · [OEIS A245212 & Lean 4](https://doi.org/10.5281/zenodo.24670719)
+  - **Zenodo Technical Report** — [When Startup Failures Look the Same](https://doi.org/10.5281/zenodo.24096966) (Madeira diagnostics)
+  - **Security Advisory** — Credited reporter on [`py-pdf/pypdf` GHSA-rv89-cpj4-746j](https://github.com/py-pdf/pypdf/security/advisories/GHSA-rv89-cpj4-746j)
+
+---
 
 ## Open-source contributions
 
@@ -18,49 +43,36 @@ Verified against GitHub and upstream `main` history. Each pull request is counte
 | **138** | **114** | **3** | **5** | **13 / 1** |
 <!-- END GENERATED:stats -->
 
-- **Officially merged** means GitHub marks the PR merged.
-- **Squashed** means a maintainer applied my PR to `main` as a commit authored by me and said so; GitHub shows it as closed.
-- **Consolidated** means the maintainer folded the PR into a larger integration PR; my authored commits are in `main`'s history. These are not counted as merged.
+**[Full PR ledger & maintainer evidence →](OPEN_SOURCE_CONTRIBUTIONS.md)** · **[Case studies →](CASE_STUDIES.md)** · **[Interactive PR wall →](https://jelly-raytian.github.io/open-source/)**
 
-**[Full record: every PR, status, evidence and maintainer comments →](OPEN_SOURCE_CONTRIBUTIONS.md)** · **[Case studies →](CASE_STUDIES.md)**
+| Project | Selected work | Outcome |
+| :--- | :--- | :--- |
+| **[PDFCraftTool/pdfcraft](https://github.com/PDFCraftTool/pdfcraft)** (TypeScript) | PDF document-integrity fixes: rotate preserves forms, bookmarks & links ([#266](https://github.com/PDFCraftTool/pdfcraft/pull/266)); Unicode page-label prefixes ([#257](https://github.com/PDFCraftTool/pdfcraft/pull/257)); freeze on oversized ranges ([#264](https://github.com/PDFCraftTool/pdfcraft/pull/264)) | 39 merged |
+| **[willfaust/Madeira](https://github.com/willfaust/Madeira)** (C, Swift; Wine/FEX on iOS) | Startup buffer overwrite for 260+ char paths with ASan/UBSan repro ([#471](https://github.com/willfaust/Madeira/pull/471)); Steam Cloud unreadable-save safety ([#472](https://github.com/willfaust/Madeira/pull/472)); Vulkan, TaskbarList & UTF-8 launch paths | 4 merged · 3 squashed · 5 consolidated |
+| **[Leviidev/Henge](https://github.com/Leviidev/Henge)** (C, Swift; macOS on iOS/iPadOS) | Prevented input-file truncation on same-file/hardlink/symlink paths; prevented duplicate install on double tap | Merged |
+| **[DaKheera47/job-ops](https://github.com/DaKheera47/job-ops)** (TypeScript) | Timezone/DST-accurate posting dates ([#788](https://github.com/DaKheera47/job-ops/pull/788)); client-side text-PDF import ([#789](https://github.com/DaKheera47/job-ops/pull/789)) | 3 merged |
 
-### Selected contributions
+---
 
-| Project | Contribution | Outcome |
-|---|---|---|
-| [willfaust/Madeira](https://github.com/willfaust/Madeira) (C, Swift; Wine/FEX on iOS) | Fixed a startup buffer overwrite for working directories of 260+ characters, with an ASan/UBSan reproduction ([#471](https://github.com/willfaust/Madeira/pull/471)); stopped Steam Cloud sync from treating unreadable saves as local edits ([#472](https://github.com/willfaust/Madeira/pull/472)); Vulkan, TaskbarList and UTF-8 launch-path work ([#400](https://github.com/willfaust/Madeira/pull/400), [#451](https://github.com/willfaust/Madeira/pull/451), [#456](https://github.com/willfaust/Madeira/pull/456), [#465](https://github.com/willfaust/Madeira/pull/465)) | 4 merged, 3 squashed onto `main`, 5 consolidated, 1 experimental draft |
-| [PDFCraftTool/pdfcraft](https://github.com/PDFCraftTool/pdfcraft) (TypeScript) | PDF document-integrity fixes: rotate keeps forms, bookmarks and links ([#266](https://github.com/PDFCraftTool/pdfcraft/pull/266)); Unicode page-label prefixes ([#257](https://github.com/PDFCraftTool/pdfcraft/pull/257)); freeze on oversized label ranges ([#264](https://github.com/PDFCraftTool/pdfcraft/pull/264)) | 39 merged, 0 open |
-| [DaKheera47/job-ops](https://github.com/DaKheera47/job-ops) (TypeScript) | Timezone/DST-correct posting dates ([#788](https://github.com/DaKheera47/job-ops/pull/788)); text-PDF import ([#789](https://github.com/DaKheera47/job-ops/pull/789)); resume style metadata ([#787](https://github.com/DaKheera47/job-ops/pull/787)) | 3 merged, 5 open |
+## Featured Projects
 
-Many of these were developed with AI coding assistance, which the PR descriptions state. Test results quoted in the case studies are the ones each PR reports; I mark where upstream validation is independent.
+- **[WatDesk](https://github.com/Jelly-RayTian/WatDesk)** — Local-first Edge extension unifying Waterloo LEARN, Crowdmark & Odyssey deadlines with optional Google Calendar sync (TypeScript, React · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/watdesk/kbfogfkpplnjkcenbpnjilnhhckkdikb)).
+- **[ctxport](https://github.com/Memoryport/ctxport)** — Local-first Python CLI & MCP server for migrating conversation history and coverage-checked memory across AI assistants.
+- **[QuantLab](https://jelly-raytian.github.io/projects/quantlab/)** & **[MathLab](https://jelly-raytian.github.io/projects/mathlab/)** — Quantitative research and interactive math visualization apps.
+- **[WechatSignals](https://github.com/Jelly-RayTian/WechatSignals)** — Privacy-first macOS tool for analysing one-to-one chats locally (TypeScript, Swift, Keychain).
+- **[CodeCompass](https://github.com/Jelly-RayTian/CodeCompass)** & **[Chronicle](https://github.com/Jelly-RayTian/Chronicle)** — Local-first desktop apps in Rust.
+- **Hackathon builds ([ItsMyHack](https://github.com/ItsMyHack))** — [Stasis](https://github.com/ItsMyHack/Stasis) (1st), [DataNexus](https://github.com/ItsMyHack/DataNexus) (2nd), [CivicVerse](https://github.com/ItsMyHack/CivicVerse) (3rd), [Exodus](https://github.com/ItsMyHack/exodus) (Winner), [SeedFlow](https://github.com/ItsMyHack/Seedtrack).
 
-## Projects
+---
 
-- **[WatDesk](https://github.com/Jelly-RayTian/WatDesk)**: an Edge side-panel extension that gathers Waterloo deadlines, exams and grades from LEARN, Crowdmark and Odyssey into one timeline. Data stays in the browser; passwords are never read. TypeScript, [v1.11.0 released](https://github.com/Jelly-RayTian/WatDesk/releases/latest) with optional Google Calendar sync; live on [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/watdesk/kbfogfkpplnjkcenbpnjilnhhckkdikb). Independent student project, not a University of Waterloo product.
-- **[WechatSignals](https://github.com/Jelly-RayTian/WechatSignals)**: local-first macOS client for analysing one-to-one WeChat chats (read-only access, anonymisation, SQLite, Keychain). TypeScript.
-- **[CodeCompass](https://github.com/Jelly-RayTian/CodeCompass)** and **[Chronicle](https://github.com/Jelly-RayTian/Chronicle)**: local-first desktop apps in Rust (Tauri for CodeCompass).
-- **[Madeira-Experimental](https://github.com/Jelly-RayTian/Madeira-Experimental)**: an unofficial research fork exploring Windows x64 Vulkan on iPad. Incomplete, and not an official Madeira port.
+## Experience & Education
 
-## Hackathons
+- **Power Swytch** — Incoming Part-time Analyst (quantitative power trading · remote)
+- **Shinsoft Information Co., Ltd** — Software Development Intern (Shanghai, Jun–Aug 2026): defect reproduction, testing, and fix verification for business software.
+- **University of Waterloo** — Honours Bachelor of Mathematics, Co-op (Sep 2026 – Present · first Co-op term May–Aug 2027).
 
-Team projects from hackathons, kept together in the [ItsMyHack](https://github.com/ItsMyHack) organization (formerly CommunihacksSeed). SeedFlow and Exodus were built with teammates and with AI coding assistance.
+**Tech:** TypeScript · JavaScript · React · Python · Racket · SQL · C · C++ · Swift · Rust · Git & GitHub Actions
 
-- **[Stasis](https://github.com/ItsMyHack/Stasis)** (K-Dub Hacks 2026) — **1st place, Track 3 "Audit-Ready, Faster"**: gets a small manufacturer ready for ISO 9001 from the documents it already has; staff dump photos, emails, spreadsheets and voice notes, and Stasis maps them to the standard's clauses and shows the gaps. [Live demo](https://csclub.uwaterloo.ca/~j49ni/stasis/).
-- **[DataNexus](https://github.com/ItsMyHack/DataNexus)** (K-Dub Hacks 2026) — **2nd place, Track 2 "Your Data, Working for You"**: turns a manufacturer's website, PDF spec sheets and spreadsheets into structured product records, each value linked to its source, with reviewer sign-off before export. [Live demo](https://csclub.uwaterloo.ca/~j49ni/datanexus/).
-- **[CivicVerse](https://github.com/ItsMyHack/CivicVerse)** (K-Dub Hacks 2026) — **3rd place, Track 4 "Smalltown Big Portal"**: a demo community portal for St. Jacobs, Ontario, with a map, a grounded assistant and non-emergency reporting that staff handle in a console. [Live demo](https://csclub.uwaterloo.ca/~j49ni/civicverse/).
-- **[Exodus](https://github.com/ItsMyHack/exodus)** (CIVIC Hack 2026) — **Winner, Best Storytelling and Visualizations** ([Devpost](https://devpost.com/software/exodus-czjiq5)): plain-language explanations of City of Toronto council decisions, each statement linked to the official record. [Live site](https://csclub.uwaterloo.ca/~j49ni/exodus/).
-- **[SeedFlow](https://github.com/ItsMyHack/Seedtrack)** (CommuniHacks 2026, Challenge 3): seed request, inventory and order management for Youth in Food Systems. A prototype with fictional demo data, not an official YFS service.
+---
 
-## Technologies (from the code above)
-
-TypeScript · Rust · C · Swift (small changes) · Python (tests and tooling) · Vulkan/MoltenVK basics · PDF internals (pdf-lib, PDF.js) · Git, GitHub Actions
-
-## Experience
-
-**Software Development Intern — Shinsoft Information Co., Ltd** (Shanghai, China), Jun–Aug 2026, full-time. Software testing and defect investigation: reproduced reported defects in a business application and documented the steps, inputs and conditions needed to trigger them; verified fixes after correction, including a data-saving issue.
-
-## Education
-
-University of Waterloo, Honours Bachelor of Mathematics (Co-operative Program), started September 2026. During my study term I am looking to join an early-stage team part-time (10–15 hours/week) to build real products; my first official Co-op work term is May–Aug 2027.
-
-<sub>Statistics are refreshed by [a scheduled workflow](.github/workflows/update-contributions.yml); see [MAINTAINING.md](MAINTAINING.md).</sub>
+<sub>PR statistics are refreshed automatically by [update-contributions.yml](.github/workflows/update-contributions.yml); see [MAINTAINING.md](MAINTAINING.md).</sub>
