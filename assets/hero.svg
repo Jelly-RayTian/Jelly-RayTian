@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 132" width="800" height="132" role="img" aria-label="Hey, I'm Ray — Honours Mathematics (Co-op) at the University of Waterloo">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6">
+        <animate attributeName="stop-color" values="#3b82f6;#6366f1;#10b981;#3b82f6" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#6366f1">
+        <animate attributeName="stop-color" values="#6366f1;#10b981;#3b82f6;#6366f1" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#10b981">
+        <animate attributeName="stop-color" values="#10b981;#3b82f6;#6366f1;#10b981" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <style>
+      .title { font: 800 54px/1.1 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; letter-spacing: -0.03em; }
+      .sub { font: 500 18px/1.4 ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #8b949e; letter-spacing: 0.01em; }
+      .wave { transform-origin: 545px 62px; animation: wave 2.4s ease-in-out infinite; display: inline-block; }
+      @keyframes wave {
+        0%, 60%, 100% { transform: rotate(0deg); }
+        10%, 30% { transform: rotate(16deg); }
+        20% { transform: rotate(-10deg); }
+        40% { transform: rotate(-6deg); }
+        50% { transform: rotate(10deg); }
+      }
+    </style>
+  </defs>
+  <text x="380" y="68" text-anchor="middle" class="title" fill="url(#g)">Hey, I'm Ray</text>
+  <g class="wave">
+    <text x="548" y="66" font-size="44">👋</text>
+  </g>
+  <text x="400" y="108" text-anchor="middle" class="sub">Honours Mathematics (Co-op) · University of Waterloo</text>
+</svg>

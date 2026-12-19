@@ -1,39 +1,55 @@
 <div align="center">
 
-# Hi, I'm Ray Tian
-
-**Honours Mathematics (Co-op) at the University of Waterloo**  
-Software engineering · Data & quantitative analysis · Open-source contributor
+<img src="./assets/hero.svg" alt="Hey, I'm Ray — Honours Mathematics (Co-op) at the University of Waterloo" width="100%" />
 
 English | [简体中文](./README.zh-CN.md)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-jelly--raytian.github.io-111827?style=flat-square)](https://jelly-raytian.github.io/)
-[![中文主页](https://img.shields.io/badge/中文版-/zh/-374151?style=flat-square)](https://jelly-raytian.github.io/zh/)
-[![Security](https://img.shields.io/badge/Security-Advisories-0D7A52?style=flat-square)](https://jelly-raytian.github.io/security/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ray%20Tian-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ray-tian-604726444/)
+![Profile Views](https://komarev.com/ghpvc/?username=Jelly-RayTian&style=flat-square&color=3b82f6)
 
 </div>
 
 ---
 
-I build practical tools, fix real bugs in open-source software (reproduce first, test thoroughly), and explore math, data, and systems. Outside of code, I play **table tennis**, **Go (Weiqi)**, and **piano**, and enjoy **osu!mania**.
+### 👨‍💻 About me
 
-### Highlights
+- 🎓 Honours Mathematics (Co-op) student at the **University of Waterloo**
+- 🏆 **4 Hackathon Prizes (Nov 2026)** — **1st** ([Stasis](https://github.com/ItsMyHack/Stasis)), **2nd** ([DataNexus](https://github.com/ItsMyHack/DataNexus)), **3rd** ([CivicVerse](https://github.com/ItsMyHack/CivicVerse)) at K-Dub Hacks 2026 · **Winner** ([Exodus](https://devpost.com/software/exodus-czjiq5)) at CIVIC Hack 2026
+- 🧩 [**WatDesk**](https://github.com/Jelly-RayTian/WatDesk) ![Stars](https://img.shields.io/github/stars/Jelly-RayTian/WatDesk?style=flat-square&label=%E2%98%85&color=f59e0b) — Edge extension unifying Waterloo LEARN, Crowdmark & Odyssey deadlines with Google Calendar sync
+- 🧠 [**ctxport**](https://github.com/Memoryport/ctxport) ![Stars](https://img.shields.io/github/stars/Memoryport/ctxport?style=flat-square&label=%E2%98%85&color=f59e0b) — Local-first Python CLI & MCP server for migrating conversation history and structured memory across AI assistants
+- 🛡️ **Security & Research** — Credited reporter on [`py-pdf/pypdf` GHSA-rv89-cpj4-746j](https://github.com/py-pdf/pypdf/security/advisories/GHSA-rv89-cpj4-746j) · 3 Zenodo preprints (AI memory & Lean 4 number theory) · Kaggle Santa 2026 **Top 10.2%**
+- 🏓 Outside of code: table tennis, Go (Weiqi), piano, osu!mania & running a Bilibili channel (3M+ plays)
 
-- **Hackathons (Nov 2026)**
-  - **[K-Dub Hacks 2026](https://kdubhacks.com/recap)** (48h, Waterloo, 41 projects) — **1st** in Track 3 ([Stasis](https://github.com/ItsMyHack/Stasis)), **2nd** in Track 2 ([DataNexus](https://github.com/ItsMyHack/DataNexus)), **3rd** in Track 4 ([CivicVerse](https://github.com/ItsMyHack/CivicVerse)); two-person team with Jun Xi Ni.
-  - **[CIVIC Hack 2026](https://civic-hack-2026.devpost.com/)** (Future Cities Institute, UW) — **Winner, Best Storytelling & Visualizations** with [Exodus](https://devpost.com/software/exodus-czjiq5).
-- **Competitions**
-  - **[Kaggle · Santa 2026](https://www.kaggle.com/competitions/santa-2026)** — Team captain (`Waterloo Hackers`), **Top 10.2%** (672 / 6,611 teams).
-  - **Euclid Mathematics Contest 2025** — **83 / 100**.
-- **Research & Security**
-  - **Zenodo Preprints** — [AI Assistant Memory Migration](https://doi.org/10.5281/zenodo.25234089) · [OEIS A340896 Proof & Lean 4](https://doi.org/10.5281/zenodo.24671123) · [OEIS A245212 & Lean 4](https://doi.org/10.5281/zenodo.24670719)
-  - **Zenodo Technical Report** — [When Startup Failures Look the Same](https://doi.org/10.5281/zenodo.24096966) (Madeira diagnostics)
-  - **Security Advisory** — Credited reporter on [`py-pdf/pypdf` GHSA-rv89-cpj4-746j](https://github.com/py-pdf/pypdf/security/advisories/GHSA-rv89-cpj4-746j)
+### 🤝 Connect with me
+
+[![Website](https://img.shields.io/badge/WEBSITE-111827?style=for-the-badge&logo=astro&logoColor=white)](https://jelly-raytian.github.io/)
+[![中文版](https://img.shields.io/badge/中文主页-374151?style=for-the-badge)](https://jelly-raytian.github.io/zh/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ray-tian-604726444/)
+[![Security](https://img.shields.io/badge/SECURITY-0D7A52?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://jelly-raytian.github.io/security/)
 
 ---
 
-## Open-source contributions
+### 🛠️ Stuff I use
+
+<div align="center">
+
+[![Tech Stack](https://skillicons.dev/icons?i=ts,js,react,py,c,cpp,swift,rust,astro,vite,git,github,githubactions,vscode,sqlite,linux&perline=8)](https://jelly-raytian.github.io/#skills)
+
+</div>
+
+---
+
+### 📊 My GitHub
+
+<div align="center">
+
+<a href="https://jelly-raytian.github.io/open-source/">
+  <img src="./assets/overview.svg" alt="Ray Tian GitHub and Open-Source Stats" width="100%" />
+</a>
+
+</div>
+
+<details>
+<summary><strong>Full Open-Source Contribution Ledger &amp; Selected PRs</strong></summary>
 
 Verified against GitHub and upstream `main` history. Each pull request is counted once, under one status.
 
@@ -43,7 +59,7 @@ Verified against GitHub and upstream `main` history. Each pull request is counte
 | **138** | **114** | **3** | **5** | **13 / 1** |
 <!-- END GENERATED:stats -->
 
-**[Full PR ledger & maintainer evidence →](OPEN_SOURCE_CONTRIBUTIONS.md)** · **[Case studies →](CASE_STUDIES.md)** · **[Interactive PR wall →](https://jelly-raytian.github.io/open-source/)**
+**[Full PR ledger →](OPEN_SOURCE_CONTRIBUTIONS.md)** · **[Case studies →](CASE_STUDIES.md)** · **[Interactive PR wall →](https://jelly-raytian.github.io/open-source/)**
 
 | Project | Selected work | Outcome |
 | :--- | :--- | :--- |
@@ -52,27 +68,14 @@ Verified against GitHub and upstream `main` history. Each pull request is counte
 | **[Leviidev/Henge](https://github.com/Leviidev/Henge)** (C, Swift; macOS on iOS/iPadOS) | Prevented input-file truncation on same-file/hardlink/symlink paths; prevented duplicate install on double tap | Merged |
 | **[DaKheera47/job-ops](https://github.com/DaKheera47/job-ops)** (TypeScript) | Timezone/DST-accurate posting dates ([#788](https://github.com/DaKheera47/job-ops/pull/788)); client-side text-PDF import ([#789](https://github.com/DaKheera47/job-ops/pull/789)) | 3 merged |
 
----
-
-## Featured Projects
-
-- **[WatDesk](https://github.com/Jelly-RayTian/WatDesk)** — Local-first Edge extension unifying Waterloo LEARN, Crowdmark & Odyssey deadlines with optional Google Calendar sync (TypeScript, React · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/watdesk/kbfogfkpplnjkcenbpnjilnhhckkdikb)).
-- **[ctxport](https://github.com/Memoryport/ctxport)** — Local-first Python CLI & MCP server for migrating conversation history and coverage-checked memory across AI assistants.
-- **[QuantLab](https://jelly-raytian.github.io/projects/quantlab/)** & **[MathLab](https://jelly-raytian.github.io/projects/mathlab/)** — Quantitative research and interactive math visualization apps.
-- **[WechatSignals](https://github.com/Jelly-RayTian/WechatSignals)** — Privacy-first macOS tool for analysing one-to-one chats locally (TypeScript, Swift, Keychain).
-- **[CodeCompass](https://github.com/Jelly-RayTian/CodeCompass)** & **[Chronicle](https://github.com/Jelly-RayTian/Chronicle)** — Local-first desktop apps in Rust.
-- **Hackathon builds ([ItsMyHack](https://github.com/ItsMyHack))** — [Stasis](https://github.com/ItsMyHack/Stasis) (1st), [DataNexus](https://github.com/ItsMyHack/DataNexus) (2nd), [CivicVerse](https://github.com/ItsMyHack/CivicVerse) (3rd), [Exodus](https://github.com/ItsMyHack/exodus) (Winner), [SeedFlow](https://github.com/ItsMyHack/Seedtrack).
+</details>
 
 ---
 
-## Experience & Education
+### 🐍 My commits, as snake food
 
-- **Power Swytch** — Incoming Part-time Analyst (quantitative power trading · remote)
-- **Shinsoft Information Co., Ltd** — Software Development Intern (Shanghai, Jun–Aug 2026): defect reproduction, testing, and fix verification for business software.
-- **University of Waterloo** — Honours Bachelor of Mathematics, Co-op (Sep 2026 – Present · first Co-op term May–Aug 2027).
-
-**Tech:** TypeScript · JavaScript · React · Python · Racket · SQL · C · C++ · Swift · Rust · Git & GitHub Actions
-
----
-
-<sub>PR statistics are refreshed automatically by [update-contributions.yml](.github/workflows/update-contributions.yml); see [MAINTAINING.md](MAINTAINING.md).</sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jelly-RayTian/Jelly-RayTian/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jelly-RayTian/Jelly-RayTian/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Jelly-RayTian/Jelly-RayTian/output/github-contribution-grid-snake.svg" />
+</picture>

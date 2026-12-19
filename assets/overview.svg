@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 236" width="840" height="236" role="img" aria-label="Ray Tian GitHub stats and languages overview">
+  <defs>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="50%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#121722"/>
+      <stop offset="100%" stop-color="#0b0e14"/>
+    </linearGradient>
+    <style>
+      .h { font: 700 17px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #f3f4f6; }
+      .k { font: 500 13.5px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #9ca3af; }
+      .v { font: 700 14.5px/1 ui-monospace, SFMono-Regular, Menlo, monospace; fill: #f9fafb; }
+      .l { font: 500 13px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #d1d5db; }
+      .dot { font-size: 13px; }
+    </style>
+  </defs>
+
+  <!-- Left Card: GitHub & Open-Source Stats -->
+  <rect x="2" y="2" width="406" height="232" rx="14" fill="url(#cardBg)" stroke="url(#borderGrad)" stroke-width="2"/>
+  <text x="24" y="36" class="h">GitHub &amp; Open-Source Stats</text>
+
+  <text x="24" y="76" class="k">External Pull Requests</text>
+  <text x="384" y="76" text-anchor="end" class="v">138</text>
+
+  <text x="24" y="110" class="k">Officially Merged PRs</text>
+  <text x="384" y="110" text-anchor="end" class="v" fill="#4ade9a">114</text>
+
+  <text x="24" y="144" class="k">Public Repositories</text>
+  <text x="384" y="144" text-anchor="end" class="v">55</text>
+
+  <text x="24" y="178" class="k">Total Stars (Own Repos)</text>
+  <text x="384" y="178" text-anchor="end" class="v" fill="#f5c451">19</text>
+
+  <text x="24" y="212" class="k">Hackathon Wins (Nov 2026)</text>
+  <text x="384" y="212" text-anchor="end" class="v" fill="#7ca8ff">4</text>
+
+  <!-- Right Card: Languages by Repo -->
+  <rect x="432" y="2" width="406" height="232" rx="14" fill="url(#cardBg)" stroke="url(#borderGrad)" stroke-width="2"/>
+  <text x="454" y="36" class="h">Languages by Repo</text>
+
+  <!-- TypeScript: 10 -->
+  <text x="454" y="76" class="l">TypeScript</text>
+  <rect x="556" y="65" width="214" height="10" rx="5" fill="#1e293b"/>
+  <rect x="556" y="65" width="214" height="10" rx="5" fill="#3178c6"/>
+  <text x="814" y="76" text-anchor="end" class="v">10</text>
+
+  <!-- JavaScript: 7 -->
+  <text x="454" y="110" class="l">JavaScript</text>
+  <rect x="556" y="99" width="214" height="10" rx="5" fill="#1e293b"/>
+  <rect x="556" y="99" width="150" height="10" rx="5" fill="#f1e05a"/>
+  <text x="814" y="110" text-anchor="end" class="v">7</text>
+
+  <!-- Python: 3 -->
+  <text x="454" y="144" class="l">Python</text>
+  <rect x="556" y="133" width="214" height="10" rx="5" fill="#1e293b"/>
+  <rect x="556" y="133" width="64" height="10" rx="5" fill="#3572a5"/>
+  <text x="814" y="144" text-anchor="end" class="v">3</text>
+
+  <!-- Rust: 2 -->
+  <text x="454" y="178" class="l">Rust</text>
+  <rect x="556" y="167" width="214" height="10" rx="5" fill="#1e293b"/>
+  <rect x="556" y="167" width="43" height="10" rx="5" fill="#dea584"/>
+  <text x="814" y="178" text-anchor="end" class="v">2</text>
+
+  <!-- HTML / Obj-C / C / Swift -->
+  <text x="454" y="212" class="l">HTML / Obj-C</text>
+  <rect x="556" y="201" width="214" height="10" rx="5" fill="#1e293b"/>
+  <rect x="556" y="201" width="43" height="10" rx="5" fill="#4ade9a"/>
+  <text x="814" y="212" text-anchor="end" class="v">2</text>
+</svg>
