@@ -112,11 +112,11 @@ Verified against GitHub and upstream `main` history. Each pull request is counte
 ### 📐 Daily Math
 
 <!-- BEGIN DAILY_MATH -->
-> **Fundamental Theorem of Arithmetic** · *Number Theory* · `2026-12-19`
+> **Jensen's Inequality** · *Convex Analysis & Probability* · `2026-12-20`
 >
-> $$n = \prod_{i=1}^{k} p_i^{e_i} \quad (\text{unique up to order for every } n > 1)$$
+> $$f\!\left(\mathbb{E}[X]\right) \le \mathbb{E}\!\left[f(X)\right] \quad (\text{for convex } f)$$
 >
-> _Turns multiplicative functions like τ(n) and σ(n) into prime-power products._
+> _Explains why volatility hurts geometric returns and underpins KL divergence._
 <!-- END DAILY_MATH -->
 
 ---
