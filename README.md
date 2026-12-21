@@ -112,11 +112,11 @@ Verified against GitHub and upstream `main` history. Each pull request is counte
 ### 📐 Daily Math
 
 <!-- BEGIN DAILY_MATH -->
-> **Jensen's Inequality** · *Convex Analysis & Probability* · `2026-12-20`
+> **Lagrange's Theorem** · *Group Theory · 1771* · `2026-12-21`
 >
-> $$f\!\left(\mathbb{E}[X]\right) \le \mathbb{E}\!\left[f(X)\right] \quad (\text{for convex } f)$$
+> $$H \le G \implies |H| \mid |G|$$
 >
-> _Explains why volatility hurts geometric returns and underpins KL divergence._
+> _Unifies Fermat's Little Theorem and Euler's totient theorem in one line._
 <!-- END DAILY_MATH -->
 
 ---
