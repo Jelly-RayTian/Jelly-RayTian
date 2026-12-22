@@ -112,11 +112,11 @@ Verified against GitHub and upstream `main` history. Each pull request is counte
 ### 📐 Daily Math
 
 <!-- BEGIN DAILY_MATH -->
-> **Lagrange's Theorem** · *Group Theory · 1771* · `2026-12-21`
+> **Stirling's Approximation** · *Asymptotic Analysis · 1730* · `2026-12-22`
 >
-> $$H \le G \implies |H| \mid |G|$$
+> $$n! \sim \sqrt{2\pi n}\left(\frac{n}{e}\right)^n \quad (n \to \infty)$$
 >
-> _Unifies Fermat's Little Theorem and Euler's totient theorem in one line._
+> _Connects discrete factorials with continuous exponentials and Gaussian tails._
 <!-- END DAILY_MATH -->
 
 ---
