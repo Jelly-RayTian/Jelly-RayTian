@@ -112,11 +112,11 @@ Verified against GitHub and upstream `main` history. Each pull request is counte
 ### 📐 Daily Math
 
 <!-- BEGIN DAILY_MATH -->
-> **Stirling's Approximation** · *Asymptotic Analysis · 1730* · `2026-12-22`
+> **Euler's Product Formula** · *Number Theory · 1737* · `2026-12-23`
 >
-> $$n! \sim \sqrt{2\pi n}\left(\frac{n}{e}\right)^n \quad (n \to \infty)$$
+> $$\sum_{n=1}^{\infty} \frac{1}{n^s} = \prod_{p\text{ prime}} \frac{1}{1 - p^{-s}} \quad (\operatorname{Re}(s) > 1)$$
 >
-> _Connects discrete factorials with continuous exponentials and Gaussian tails._
+> _Links the Riemann zeta function directly to the distribution of prime numbers._
 <!-- END DAILY_MATH -->
 
 ---
