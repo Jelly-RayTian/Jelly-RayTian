@@ -112,11 +112,11 @@ Verified against GitHub and upstream `main` history. Each pull request is counte
 ### 📐 Daily Math
 
 <!-- BEGIN DAILY_MATH -->
-> **Euler's Product Formula** · *Number Theory · 1737* · `2026-12-23`
+> **Fermat's Little Theorem** · *Modular Arithmetic · 1640* · `2026-12-24`
 >
-> $$\sum_{n=1}^{\infty} \frac{1}{n^s} = \prod_{p\text{ prime}} \frac{1}{1 - p^{-s}} \quad (\operatorname{Re}(s) > 1)$$
+> $$a^{p-1} \equiv 1 \pmod{p} \quad \text{for prime } p \text{ and } \gcd(a, p) = 1$$
 >
-> _Links the Riemann zeta function directly to the distribution of prime numbers._
+> _A cornerstone of modern primality testing, cryptography, and finite fields._
 <!-- END DAILY_MATH -->
 
 ---
