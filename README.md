@@ -112,11 +112,11 @@ Verified against GitHub and upstream `main` history. Each pull request is counte
 ### 📐 Daily Math
 
 <!-- BEGIN DAILY_MATH -->
-> **Fermat's Little Theorem** · *Modular Arithmetic · 1640* · `2026-12-24`
+> **Euclid's Infinitude of Primes** · *Number Theory · c. 300 BC* · `2026-12-25`
 >
-> $$a^{p-1} \equiv 1 \pmod{p} \quad \text{for prime } p \text{ and } \gcd(a, p) = 1$$
+> $$N = \prod_{i=1}^{k} p_i + 1 \implies \exists\, p \mid N \text{ with } p \notin \{p_1, \dots, p_k\}$$
 >
-> _A cornerstone of modern primality testing, cryptography, and finite fields._
+> _One of the oldest and cleanest proofs by contradiction in all of mathematics._
 <!-- END DAILY_MATH -->
 
 ---
