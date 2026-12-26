@@ -112,11 +112,11 @@ Verified against GitHub and upstream `main` history. Each pull request is counte
 ### 📐 Daily Math
 
 <!-- BEGIN DAILY_MATH -->
-> **Euclid's Infinitude of Primes** · *Number Theory · c. 300 BC* · `2026-12-25`
+> **Divisor-Count Inequality (OEIS A340896)** · *Divisor Functions · Formalized in Lean 4* · `2026-12-26`
 >
-> $$N = \prod_{i=1}^{k} p_i + 1 \implies \exists\, p \mid N \text{ with } p \notin \{p_1, \dots, p_k\}$$
+> $$\tau(n^2) < 2\tau(n) \iff n = p^k \text{ for some prime } p \text{ and } k \ge 0$$
 >
-> _One of the oldest and cleanest proofs by contradiction in all of mathematics._
+> _One prime factor keeps (2e+1)/(e+1) < 2; two or more force the ratio above 2._
 <!-- END DAILY_MATH -->
 
 ---
