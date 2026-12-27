@@ -112,11 +112,11 @@ Verified against GitHub and upstream `main` history. Each pull request is counte
 ### 📐 Daily Math
 
 <!-- BEGIN DAILY_MATH -->
-> **Divisor-Count Inequality (OEIS A340896)** · *Divisor Functions · Formalized in Lean 4* · `2026-12-26`
+> **Chinese Remainder Theorem** · *Algebra & Number Theory* · `2026-12-27`
 >
-> $$\tau(n^2) < 2\tau(n) \iff n = p^k \text{ for some prime } p \text{ and } k \ge 0$$
+> $$\gcd(m_1, m_2) = 1 \implies \mathbb{Z}/(m_1 m_2)\mathbb{Z} \cong (\mathbb{Z}/m_1\mathbb{Z}) \times (\mathbb{Z}/m_2\mathbb{Z})$$
 >
-> _One prime factor keeps (2e+1)/(e+1) < 2; two or more force the ratio above 2._
+> _Decomposes modular systems into independent prime-power components._
 <!-- END DAILY_MATH -->
 
 ---
