@@ -112,11 +112,11 @@ Verified against GitHub and upstream `main` history. Each pull request is counte
 ### 📐 Daily Math
 
 <!-- BEGIN DAILY_MATH -->
-> **Chinese Remainder Theorem** · *Algebra & Number Theory* · `2026-12-27`
+> **Bézout's Identity** · *Elementary Number Theory* · `2026-12-28`
 >
-> $$\gcd(m_1, m_2) = 1 \implies \mathbb{Z}/(m_1 m_2)\mathbb{Z} \cong (\mathbb{Z}/m_1\mathbb{Z}) \times (\mathbb{Z}/m_2\mathbb{Z})$$
+> $$\forall\, a, b \in \mathbb{Z}\text{ (not both } 0\text{)},\ \exists\, x, y \in \mathbb{Z} \text{ such that } ax + by = \gcd(a, b)$$
 >
-> _Decomposes modular systems into independent prime-power components._
+> _The engine behind modular inverses and the Extended Euclidean Algorithm._
 <!-- END DAILY_MATH -->
 
 ---
