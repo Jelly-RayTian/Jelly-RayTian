@@ -112,11 +112,11 @@ Verified against GitHub and upstream `main` history. Each pull request is counte
 ### 📐 Daily Math
 
 <!-- BEGIN DAILY_MATH -->
-> **Bézout's Identity** · *Elementary Number Theory* · `2026-12-28`
+> **Euler's Polyhedron Formula** · *Topology & Graph Theory · 1752* · `2026-12-29`
 >
-> $$\forall\, a, b \in \mathbb{Z}\text{ (not both } 0\text{)},\ \exists\, x, y \in \mathbb{Z} \text{ such that } ax + by = \gcd(a, b)$$
+> $$V - E + F = 2$$
 >
-> _The engine behind modular inverses and the Extended Euclidean Algorithm._
+> _A topological invariant for every connected planar graph or convex polyhedron._
 <!-- END DAILY_MATH -->
 
 ---
