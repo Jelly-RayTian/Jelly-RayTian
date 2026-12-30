@@ -112,11 +112,11 @@ Verified against GitHub and upstream `main` history. Each pull request is counte
 ### 📐 Daily Math
 
 <!-- BEGIN DAILY_MATH -->
-> **Euler's Polyhedron Formula** · *Topology & Graph Theory · 1752* · `2026-12-29`
+> **Cauchy–Schwarz Inequality** · *Linear Algebra & Analysis* · `2026-12-30`
 >
-> $$V - E + F = 2$$
+> $$\left|\langle u, v \rangle\right|^2 \le \langle u, u \rangle \langle v, v \rangle$$
 >
-> _A topological invariant for every connected planar graph or convex polyhedron._
+> _Underpins correlation bounds, Hilbert spaces, and quantitative portfolio risk._
 <!-- END DAILY_MATH -->
 
 ---
