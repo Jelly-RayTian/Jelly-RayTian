@@ -112,11 +112,11 @@ Verified against GitHub and upstream `main` history. Each pull request is counte
 ### 📐 Daily Math
 
 <!-- BEGIN DAILY_MATH -->
-> **Cauchy–Schwarz Inequality** · *Linear Algebra & Analysis* · `2026-12-30`
+> **Wilson's Theorem** · *Number Theory · 1770* · `2026-12-31`
 >
-> $$\left|\langle u, v \rangle\right|^2 \le \langle u, u \rangle \langle v, v \rangle$$
+> $$(p - 1)! \equiv -1 \pmod{p} \iff p \text{ is prime } (p > 1)$$
 >
-> _Underpins correlation bounds, Hilbert spaces, and quantitative portfolio risk._
+> _An exact algebraic characterization of prime numbers via factorial residues._
 <!-- END DAILY_MATH -->
 
 ---
