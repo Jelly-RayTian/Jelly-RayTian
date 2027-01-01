@@ -112,11 +112,11 @@ Verified against GitHub and upstream `main` history. Each pull request is counte
 ### 📐 Daily Math
 
 <!-- BEGIN DAILY_MATH -->
-> **Wilson's Theorem** · *Number Theory · 1770* · `2026-12-31`
+> **Fundamental Theorem of Arithmetic** · *Number Theory* · `2027-01-01`
 >
-> $$(p - 1)! \equiv -1 \pmod{p} \iff p \text{ is prime } (p > 1)$$
+> $$n = \prod_{i=1}^{k} p_i^{e_i} \quad (\text{unique up to order for every } n > 1)$$
 >
-> _An exact algebraic characterization of prime numbers via factorial residues._
+> _Turns multiplicative functions like τ(n) and σ(n) into prime-power products._
 <!-- END DAILY_MATH -->
 
 ---
